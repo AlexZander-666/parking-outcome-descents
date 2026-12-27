@@ -1,0 +1,133 @@
+lean --version exit 0
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+git rev-parse HEAD exit 0
+pin mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+git rev-parse HEAD exit 0
+pin plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+git rev-parse HEAD exit 0
+pin LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+git rev-parse HEAD exit 0
+pin importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+git rev-parse HEAD exit 0
+pin proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+git rev-parse HEAD exit 0
+pin aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+git rev-parse HEAD exit 0
+pin Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+git rev-parse HEAD exit 0
+pin batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+git rev-parse HEAD exit 0
+pin Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+lean -j1 -DwarningAsError=true -o Lucky46/Basic.olean Lucky46/Basic.lean exit 0
+source Lucky46.Basic 19ac1e9d6e15deecf374826170264409263c833bb0a95cd6c000d4e3a4dc942a
+lean -j1 -DwarningAsError=true -o Lucky46/Patterns.olean Lucky46/Patterns.lean exit 0
+source Lucky46.Patterns 07481821a056a8ef03dea0fb7c97afc822501a02be62d3b85c457f6ab6d6fceb
+lean -j1 -DwarningAsError=true -o Lucky46/Interfaces.olean Lucky46/Interfaces.lean exit 0
+source Lucky46.Interfaces ab10d8b622496b30503bdcc3144fe71fb8854cbcf7e7762a9f1db54d6a1685ed
+lean -j1 -DwarningAsError=true -o Lucky46/Chains.olean Lucky46/Chains.lean exit 0
+source Lucky46.Chains 161538bac56a5b9c5f909c59f168978cb4f986a43f78eba552b691482079e107
+lean -j1 -DwarningAsError=true -o Lucky46/Intervals.olean Lucky46/Intervals.lean exit 0
+source Lucky46.Intervals 37b774f9e2fe9fd5152a39c2dd5a1a7dadf0866c937935abeb94a49a5f6f0d0c
+lean -j1 -DwarningAsError=true -o Lucky46/Count.olean Lucky46/Count.lean exit 0
+source Lucky46.Count 953873fd02d5fdb9640c71dbc9913eea76ed2af16c523efcb32956a78f4a3acc
+lean -j1 -DwarningAsError=true -o Lucky46/Blocks.olean Lucky46/Blocks.lean exit 0
+source Lucky46.Blocks 994c581888643fb93c48510049c14bb709526277f84124ca69a330afba95038a
+lean -j1 -DwarningAsError=true -o Lucky46/Four.olean Lucky46/Four.lean exit 0
+source Lucky46.Four df7a10bfca0d80cf05cc506182d2fa95c465adec1293f0adbe61630f65da7176
+lean -j1 -DwarningAsError=true -o Lucky46/MonoSplit.olean Lucky46/MonoSplit.lean exit 0
+source Lucky46.MonoSplit fddeca0b0a1b347ba3731d8736fc7c1659284354488d5891e977bb8c68bedf98
+lean -j1 -DwarningAsError=true -o Lucky46/Score.olean Lucky46/Score.lean exit 0
+source Lucky46.Score d1ab7ed192c3ed6c92b08b349ddcdf849901cabeea3e4d0b9b585cf21b33ab34
+lean -j1 -DwarningAsError=true -o Lucky46/MonoEdge.olean Lucky46/MonoEdge.lean exit 0
+source Lucky46.MonoEdge 731ffff5a1bfd53245a2ad866866b7e28e3d067f2028911ed769d2d27cac8481
+lean -j1 -DwarningAsError=true -o Lucky46/Residual.olean Lucky46/Residual.lean exit 0
+source Lucky46.Residual bce62407fbcbaa5af1b196895f0dd2afaed421ecf9928be34cdb9e2eacbd9f09
+lean -j1 -DwarningAsError=true -o Lucky46/Next.olean Lucky46/Next.lean exit 0
+source Lucky46.Next b2bcfd86ee0ff7aeb514571bd62110f15610008e307505c932fb9d41261f4254
+lean -j1 -DwarningAsError=true -o Lucky46/Two.olean Lucky46/Two.lean exit 0
+source Lucky46.Two d046803dff2543ed2d780943c7898b52a1d36ae4647e32ed14d6abf545de0714
+lean -j1 -DwarningAsError=true -o Lucky46/All.olean Lucky46/All.lean exit 0
+source Lucky46.All 285160538c4254fdf9b8f42bd9b8c719f0e3b0b404332116f53061d7de979f89
+lean -j1 -DwarningAsError=true -o Lucky46/Bound.olean Lucky46/Bound.lean exit 0
+source Lucky46.Bound 0a5d9ab49ccb031e115ac78ccd68121505b3dcc8ba5c685a2e9add71b7d8ca66
+lean -j1 -DwarningAsError=true -o Lucky46/Memory.olean Lucky46/Memory.lean exit 0
+source Lucky46.Memory 8ffd9ca096e8a10ede5dee6af9f6ac9c76bda1ac615dd1b26aabbc4a2b2a77b8
+lean -j1 -DwarningAsError=true -o Lucky46/Program.olean Lucky46/Program.lean exit 0
+source Lucky46.Program 2abe434af74e9269293612471ea6b7b3756d20350cdca36cf4fe09bdfba5c3e3
+lean -j1 -DwarningAsError=true -o Lucky46/SplitPlan.olean Lucky46/SplitPlan.lean exit 0
+source Lucky46.SplitPlan 4cd06ba6f8640b9da7a0d0036c7393383bda8f6b75f055bd079818401842057c
+lean -j1 -DwarningAsError=true -o Lucky46/MonoPlan.olean Lucky46/MonoPlan.lean exit 0
+source Lucky46.MonoPlan bb9246506beb89869daf267b2a1e50fea9234bc94d1784ec64f0600dcb768358
+lean -j1 -DwarningAsError=true -o Lucky46/Schedule.olean Lucky46/Schedule.lean exit 0
+source Lucky46.Schedule 0035af544ec3d6c8739d0d96fda5c41a402729c47a6f3a037aa30e6780490d0b
+lean -j1 -DwarningAsError=true -o Lucky46/Binary.olean Lucky46/Binary.lean exit 0
+source Lucky46.Binary 5298f1a808a93c6f0ea866d03e68db29fc5e57318f28bf8a87b9164aae396710
+lean -j1 -DwarningAsError=true -o Lucky46/Execute.olean Lucky46/Execute.lean exit 0
+source Lucky46.Execute 7a9a3915fc19e03c7df395a97c275c8cfecfd09c8c7856c122e6c4ec523b6cb3
+lean -j1 -DwarningAsError=true -o Lucky46/Output.olean Lucky46/Output.lean exit 0
+source Lucky46.Output 34276ce23b9c7f18916282de9a838dd2753a457fa961740ec37db543903b1c43
+lean -j1 -DwarningAsError=true -o Lucky46/ParkingRun.olean Lucky46/ParkingRun.lean exit 0
+source Lucky46.ParkingRun b205c6639eb4225babf11d071ad6e9b58c5b72fbfdf0d5f93d65b0ab342e04d3
+lean -j1 -DwarningAsError=true -o Lucky46/Serialize.olean Lucky46/Serialize.lean exit 0
+source Lucky46.Serialize 6821cc5da3d21c5a0c58bc3e8c07455ffbd79835ff29745d9445ffa247ac8c52
+lean -j1 -DwarningAsError=true -o Lucky46/Volume.olean Lucky46/Volume.lean exit 0
+source Lucky46.Volume 15628f722f26f0c4ba8ac359188ece53220a72023e18dbcbe4ff1be480b26102
+lean -j1 -DwarningAsError=true -o Lucky46/Arithmetic.olean Lucky46/Arithmetic.lean exit 0
+source Lucky46.Arithmetic d2f94af679576cce506f04488ef77605847840c2952a170254a0fefbb989c952
+lean -j1 -DwarningAsError=true -o Lucky46/Tape.olean Lucky46/Tape.lean exit 0
+source Lucky46.Tape 1091a3899befb2318a9e89bcf5f3b482cf38db580bebeb90e25ad2abf6cd925c
+lean -j1 -DwarningAsError=true -o Lucky46/Input.olean Lucky46/Input.lean exit 0
+source Lucky46.Input e824ea843e03bb49bcd5c8d35442dba4d1c59111c07b269cd5aec575049ffd0a
+lean -j1 -DwarningAsError=true -o Lucky46/Digits.olean Lucky46/Digits.lean exit 0
+source Lucky46.Digits b541b13f32ee1bac0c8a9938006844aedbcd68439fbd1d0baa2f5ecfe1da1b8d
+lean -j1 -DwarningAsError=true -o Lucky46/Expr.olean Lucky46/Expr.lean exit 0
+source Lucky46.Expr 7ee2aab520d87ea38947e587840e809c91fcab3753512b37c1a8ced5995ca405
+lean -j1 -DwarningAsError=true -o Lucky46/Recipe.olean Lucky46/Recipe.lean exit 0
+source Lucky46.Recipe f687c3d66165ef7e378efa4e5e8e684a624e525e440dad9fddf76f9a659c2ee9
+lean -j1 -DwarningAsError=true -o Lucky46/Control.olean Lucky46/Control.lean exit 0
+source Lucky46.Control 37e5bcf7afaa300f4f50b29f512345b468725a755206bc87774adde5739f261e
+lean -j1 -DwarningAsError=true -o Lucky46/Ledger.olean Lucky46/Ledger.lean exit 0
+source Lucky46.Ledger 59dfe891513ef5a2e61cee8b7dcfaafad121c7fd79606be601871bd8253bd263
+lean -j1 -DwarningAsError=true -o Lucky46/Dispatch.olean Lucky46/Dispatch.lean exit 0
+source Lucky46.Dispatch fbb11b7c35857ca3d078fdb52725641a6abc41b574d36b219f45626d7c6404ff
+lean -j1 -DwarningAsError=true -o Lucky46/Cell.olean Lucky46/Cell.lean exit 0
+source Lucky46.Cell b922b4734fe16778292ae35c6edc5fdde0de1fb50ae723c16200527c5facf761
+lean -j1 -DwarningAsError=true -o Lucky46/Layers.olean Lucky46/Layers.lean exit 0
+source Lucky46.Layers 2c61be16c642daaa735efa4a44c3a7adbec63b8b2481117c0fd7f28b283c73d5
+lean -j1 -DwarningAsError=true -o Lucky46/Machine.olean Lucky46/Machine.lean exit 0
+source Lucky46.Machine a3c5894766d23957b8ffaf16028b0a45152e738cdf0e11d19ac8d59e2a3b6df5
+lean -j1 -DwarningAsError=true -o Lucky46/Conclusion.olean Lucky46/Conclusion.lean exit 0
+source Lucky46.Conclusion a038d5fbb90922e4d65288c811148a668428c61db094620d397aaf4fd786ec04
+lean -j1 -DwarningAsError=true -o Lucky46/SafeControl.olean Lucky46/SafeControl.lean exit 0
+source Lucky46.SafeControl 1af41b3c05bf9233cbd3728d5d5a4c33f98103f172e2e7a225b32b333a33f217
+lean -j1 -DwarningAsError=true -o Lucky46/SafeData.olean Lucky46/SafeData.lean exit 0
+source Lucky46.SafeData 4efdca80972615216967a1c36cf4d2f95ec96e16e011043f4dc9a0d3933e907c
+lean -j1 -DwarningAsError=true -o Lucky46/Boundary.olean Lucky46/Boundary.lean exit 0
+source Lucky46.Boundary 4397d0128a4d1797b43203d8e367b1a313f85cf7069a8f4c377d1182264236ba
+lean -j1 -DwarningAsError=true -o Lucky46.olean Lucky46.lean exit 0
+source Lucky46 e6e0442b29ff22bc03cd903f31acd3f0687c9b5921ca8cc107cf3344e944020b
+lean -j1 -DwarningAsError=true -o Lucky46/Packets.olean Lucky46/Packets.lean exit 0
+source Lucky46.Packets 7708f532c0f8d7ec968d6e2d999dbc73d93ce8dca4c8a99844e960f642c0a562
+lean -j1 -DwarningAsError=true -o Lucky46/Probes.olean Lucky46/Probes.lean exit 0
+source Lucky46.Probes 3a1ca5df322578f53ea1ee7ee73942efdd7241a501738b670738c7ad14f04a1c
+lean -j1 -DwarningAsError=true -o Lucky46/Edition.olean Lucky46/Edition.lean exit 0
+source Lucky46.Edition d80893ce6401c4bf7c41b85c780dc80da45ebaf232cce0c02f4896ab1b3fa7d5
+total modules 47
+leanchecker -v Lucky46 exit 0
+kernel replay PASS 47
+Counter({'def': 240, 'theorem': 193, 'lemma': 162, 'abbrev': 10, 'inductive': 8, 'structure': 6})
+lean -j1 -DwarningAsError=true FullAudit.lean exit 0
+COVERED 619 BASE ['Classical.choice.{u}', 'Quot.sound.{u}', 'propext']
+REJECT 'depends on axioms: [propext,\n sorryAx]'
+REJECT 'depends on axioms: [propext'
+REJECT 'OMITTED'
+type records and axiom order PASS 619
+verified : Statement PASS
+lean -j1 -DwarningAsError=true --run Run.lean 101 exit 0
+101 123 00000000000000000000 00000000000000000001 00000000000000000000
+101 132 00000000000000000001 00000000000000000001 00000000000000000000
+101 213 00000000000000000001 00000000000000000001 00000000000000000000
+101 231 00000000000000000001 00000000000000000001 00000000000000000000
+101 312 00000000000000000001 00000000000000000000 00000000000000000000
+101 321 00000000000000000001 00000000000000000001 00000000000000000000
+

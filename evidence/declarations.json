@@ -1,0 +1,3097 @@
+{
+ "Lucky46.certificate": [
+  "theorem",
+  "Lucky46.lean",
+  6
+ ],
+ "Lucky46.inputMask": [
+  "def",
+  "Lucky46/All.lean",
+  6
+ ],
+ "Lucky46.coefficient": [
+  "def",
+  "Lucky46/All.lean",
+  9
+ ],
+ "Lucky46.all_coeffs": [
+  "theorem",
+  "Lucky46/All.lean",
+  18
+ ],
+ "Lucky46.six": [
+  "theorem",
+  "Lucky46/All.lean",
+  28
+ ],
+ "Lucky46.maxTerm": [
+  "def",
+  "Lucky46/Arithmetic.lean",
+  5
+ ],
+ "Lucky46.op_arithmetic": [
+  "lemma",
+  "Lucky46/Arithmetic.lean",
+  7
+ ],
+ "Lucky46.code_arithmetic": [
+  "lemma",
+  "Lucky46/Arithmetic.lean",
+  11
+ ],
+ "Lucky46.past": [
+  "def",
+  "Lucky46/Arithmetic.lean",
+  22
+ ],
+ "Lucky46.arithmetic": [
+  "def",
+  "Lucky46/Arithmetic.lean",
+  24
+ ],
+ "Lucky46.arithmeticLimit": [
+  "def",
+  "Lucky46/Arithmetic.lean",
+  28
+ ],
+ "Lucky46.arithmetic_bound": [
+  "theorem",
+  "Lucky46/Arithmetic.lean",
+  30
+ ],
+ "Lucky46.actual_prefix": [
+  "theorem",
+  "Lucky46/Arithmetic.lean",
+  35
+ ],
+ "Lucky46.actual_operands": [
+  "theorem",
+  "Lucky46/Arithmetic.lean",
+  39
+ ],
+ "Lucky46.actual_sum": [
+  "theorem",
+  "Lucky46/Arithmetic.lean",
+  43
+ ],
+ "Lucky46.partial_sums": [
+  "theorem",
+  "Lucky46/Arithmetic.lean",
+  50
+ ],
+ "Lucky46.actual_partial": [
+  "theorem",
+  "Lucky46/Arithmetic.lean",
+  56
+ ],
+ "Lucky46.Word": [
+  "abbrev",
+  "Lucky46/Basic.lean",
+  6
+ ],
+ "Lucky46.Mask": [
+  "abbrev",
+  "Lucky46/Basic.lean",
+  7
+ ],
+ "Lucky46.Parking": [
+  "def",
+  "Lucky46/Basic.lean",
+  11
+ ],
+ "Lucky46.Eligible": [
+  "def",
+  "Lucky46/Basic.lean",
+  17
+ ],
+ "Lucky46.idx_decomp": [
+  "lemma",
+  "Lucky46/Basic.lean",
+  21
+ ],
+ "Lucky46.Parking.first": [
+  "lemma",
+  "Lucky46/Basic.lean",
+  28
+ ],
+ "Lucky46.Parking.edge": [
+  "lemma",
+  "Lucky46/Basic.lean",
+  35
+ ],
+ "Lucky46.Parking.eligible": [
+  "theorem",
+  "Lucky46/Basic.lean",
+  46
+ ],
+ "Lucky46.preferences": [
+  "def",
+  "Lucky46/Basic.lean",
+  51
+ ],
+ "Lucky46.prefers_target": [
+  "lemma",
+  "Lucky46/Basic.lean",
+  54
+ ],
+ "Lucky46.prefers_previous": [
+  "lemma",
+  "Lucky46/Basic.lean",
+  58
+ ],
+ "Lucky46.Eligible.predecessor": [
+  "lemma",
+  "Lucky46/Basic.lean",
+  64
+ ],
+ "Lucky46.parking_iff": [
+  "theorem",
+  "Lucky46/Basic.lean",
+  77
+ ],
+ "Lucky46.Outcome": [
+  "def",
+  "Lucky46/Basic.lean",
+  88
+ ],
+ "Lucky46.outcome_iff": [
+  "theorem",
+  "Lucky46/Basic.lean",
+  90
+ ],
+ "Lucky46.Meter": [
+  "structure",
+  "Lucky46/Binary.lean",
+  8
+ ],
+ "Lucky46.ripple": [
+  "def",
+  "Lucky46/Binary.lean",
+  14
+ ],
+ "Lucky46.ripple_ticks": [
+  "lemma",
+  "Lucky46/Binary.lean",
+  23
+ ],
+ "Lucky46.ripple_exact": [
+  "theorem",
+  "Lucky46/Binary.lean",
+  28
+ ],
+ "Lucky46.school": [
+  "def",
+  "Lucky46/Binary.lean",
+  40
+ ],
+ "Lucky46.school_ticks": [
+  "lemma",
+  "Lucky46/Binary.lean",
+  48
+ ],
+ "Lucky46.row_split": [
+  "lemma",
+  "Lucky46/Binary.lean",
+  55
+ ],
+ "Lucky46.school_exact": [
+  "theorem",
+  "Lucky46/Binary.lean",
+  62
+ ],
+ "Lucky46.Slice": [
+  "def",
+  "Lucky46/Blocks.lean",
+  7
+ ],
+ "Lucky46.checkPivot": [
+  "def",
+  "Lucky46/Blocks.lean",
+  10
+ ],
+ "Lucky46.checkPivot_iff": [
+  "lemma",
+  "Lucky46/Blocks.lean",
+  15
+ ],
+ "Lucky46.put": [
+  "def",
+  "Lucky46/Blocks.lean",
+  19
+ ],
+ "Lucky46.Children": [
+  "def",
+  "Lucky46/Blocks.lean",
+  21
+ ],
+ "Lucky46.Branch": [
+  "def",
+  "Lucky46/Blocks.lean",
+  25
+ ],
+ "Lucky46.boundD": [
+  "lemma",
+  "Lucky46/Blocks.lean",
+  29
+ ],
+ "Lucky46.Children.span": [
+  "lemma",
+  "Lucky46/Blocks.lean",
+  34
+ ],
+ "Lucky46.Branch.sound": [
+  "lemma",
+  "Lucky46/Blocks.lean",
+  39
+ ],
+ "Lucky46.Branch.unique": [
+  "lemma",
+  "Lucky46/Blocks.lean",
+  53
+ ],
+ "Lucky46.split_complete": [
+  "theorem",
+  "Lucky46/Blocks.lean",
+  64
+ ],
+ "Lucky46.slice_succ": [
+  "theorem",
+  "Lucky46/Blocks.lean",
+  84
+ ],
+ "Lucky46.slice_nil": [
+  "theorem",
+  "Lucky46/Blocks.lean",
+  89
+ ],
+ "Lucky46.Counts.perm_bound": [
+  "lemma",
+  "Lucky46/Bound.lean",
+  7
+ ],
+ "Lucky46.iv_bound": [
+  "lemma",
+  "Lucky46/Bound.lean",
+  15
+ ],
+ "Lucky46.mc_bound": [
+  "lemma",
+  "Lucky46/Bound.lean",
+  19
+ ],
+ "Lucky46.factorial_bits": [
+  "lemma",
+  "Lucky46/Bound.lean",
+  23
+ ],
+ "Lucky46.short_free": [
+  "theorem",
+  "Lucky46/Boundary.lean",
+  7
+ ],
+ "Lucky46.first_car": [
+  "theorem",
+  "Lucky46/Boundary.lean",
+  12
+ ],
+ "Lucky46.absent_first": [
+  "theorem",
+  "Lucky46/Boundary.lean",
+  20
+ ],
+ "Lucky46.high_degree": [
+  "theorem",
+  "Lucky46/Boundary.lean",
+  24
+ ],
+ "Lucky46.short_all": [
+  "theorem",
+  "Lucky46/Boundary.lean",
+  36
+ ],
+ "Lucky46.output_no_first": [
+  "theorem",
+  "Lucky46/Boundary.lean",
+  41
+ ],
+ "Lucky46.buffer": [
+  "def",
+  "Lucky46/Cell.lean",
+  7
+ ],
+ "Lucky46.bufferMax": [
+  "def",
+  "Lucky46/Cell.lean",
+  8
+ ],
+ "Lucky46.genTime": [
+  "def",
+  "Lucky46/Cell.lean",
+  10
+ ],
+ "Lucky46.genMax": [
+  "def",
+  "Lucky46/Cell.lean",
+  12
+ ],
+ "Lucky46.cellTime": [
+  "def",
+  "Lucky46/Cell.lean",
+  14
+ ],
+ "Lucky46.cellSpace": [
+  "def",
+  "Lucky46/Cell.lean",
+  17
+ ],
+ "Lucky46.Cell": [
+  "structure",
+  "Lucky46/Cell.lean",
+  20
+ ],
+ "Lucky46.computeCell": [
+  "def",
+  "Lucky46/Cell.lean",
+  24
+ ],
+ "Lucky46.cell_record": [
+  "theorem",
+  "Lucky46/Cell.lean",
+  36
+ ],
+ "Lucky46.cell_bill": [
+  "theorem",
+  "Lucky46/Cell.lean",
+  41
+ ],
+ "Lucky46.splice": [
+  "lemma",
+  "Lucky46/Chains.lean",
+  7
+ ],
+ "Lucky46.monoPat": [
+  "def",
+  "Lucky46/Chains.lean",
+  22
+ ],
+ "Lucky46.prior": [
+  "def",
+  "Lucky46/Chains.lean",
+  25
+ ],
+ "Lucky46.NonRec": [
+  "def",
+  "Lucky46/Chains.lean",
+  28
+ ],
+ "Lucky46.matches_mono": [
+  "lemma",
+  "Lucky46/Chains.lean",
+  31
+ ],
+ "Lucky46.reverse_prior": [
+  "lemma",
+  "Lucky46/Chains.lean",
+  36
+ ],
+ "Lucky46.pair_ne": [
+  "lemma",
+  "Lucky46/Chains.lean",
+  39
+ ],
+ "Lucky46.mono_chains": [
+  "theorem",
+  "Lucky46/Chains.lean",
+  42
+ ],
+ "Lucky46.record_chain": [
+  "theorem",
+  "Lucky46/Chains.lean",
+  58
+ ],
+ "Lucky46.time_poly": [
+  "theorem",
+  "Lucky46/Conclusion.lean",
+  5
+ ],
+ "Lucky46.peak_poly": [
+  "theorem",
+  "Lucky46/Conclusion.lean",
+  13
+ ],
+ "Lucky46.Original": [
+  "def",
+  "Lucky46/Conclusion.lean",
+  21
+ ],
+ "Lucky46.row_iff": [
+  "theorem",
+  "Lucky46/Conclusion.lean",
+  24
+ ],
+ "Lucky46.every_output": [
+  "theorem",
+  "Lucky46/Conclusion.lean",
+  30
+ ],
+ "Lucky46.problem46": [
+  "theorem",
+  "Lucky46/Conclusion.lean",
+  46
+ ],
+ "Lucky46.Recipe.z": [
+  "def",
+  "Lucky46/Control.lean",
+  8
+ ],
+ "Lucky46.Recipe.o": [
+  "def",
+  "Lucky46/Control.lean",
+  9
+ ],
+ "Lucky46.Recipe.e0": [
+  "def",
+  "Lucky46/Control.lean",
+  11
+ ],
+ "Lucky46.Recipe.e1": [
+  "def",
+  "Lucky46/Control.lean",
+  12
+ ],
+ "Lucky46.Recipe.equal": [
+  "def",
+  "Lucky46/Control.lean",
+  13
+ ],
+ "Lucky46.Recipe.leq": [
+  "def",
+  "Lucky46/Control.lean",
+  14
+ ],
+ "Lucky46.Recipe.add": [
+  "def",
+  "Lucky46/Control.lean",
+  15
+ ],
+ "Lucky46.Recipe.sub": [
+  "def",
+  "Lucky46/Control.lean",
+  16
+ ],
+ "Lucky46.Recipe.lExpr": [
+  "def",
+  "Lucky46/Control.lean",
+  17
+ ],
+ "Lucky46.Recipe.mono": [
+  "def",
+  "Lucky46/Control.lean",
+  19
+ ],
+ "Lucky46.Recipe.interval": [
+  "def",
+  "Lucky46/Control.lean",
+  36
+ ],
+ "Lucky46.controller": [
+  "def",
+  "Lucky46/Control.lean",
+  54
+ ],
+ "Lucky46.controller_checked": [
+  "theorem",
+  "Lucky46/Control.lean",
+  62
+ ],
+ "Lucky46.control_bound": [
+  "theorem",
+  "Lucky46/Control.lean",
+  68
+ ],
+ "Lucky46.Recipe.bit_read": [
+  "lemma",
+  "Lucky46/Control.lean",
+  77
+ ],
+ "Lucky46.Recipe.test_one": [
+  "lemma",
+  "Lucky46/Control.lean",
+  78
+ ],
+ "Lucky46.Recipe.gen_mono": [
+  "lemma",
+  "Lucky46/Control.lean",
+  81
+ ],
+ "Lucky46.Recipe.batch_eq": [
+  "lemma",
+  "Lucky46/Control.lean",
+  100
+ ],
+ "Lucky46.Recipe.gen_interval": [
+  "lemma",
+  "Lucky46/Control.lean",
+  105
+ ],
+ "Lucky46.Recipe.emit": [
+  "def",
+  "Lucky46/Control.lean",
+  130
+ ],
+ "Lucky46.Recipe.emit_eq": [
+  "theorem",
+  "Lucky46/Control.lean",
+  137
+ ],
+ "Lucky46.instructions": [
+  "def",
+  "Lucky46/Control.lean",
+  142
+ ],
+ "Lucky46.control_exact": [
+  "theorem",
+  "Lucky46/Control.lean",
+  145
+ ],
+ "Lucky46.control_safe": [
+  "theorem",
+  "Lucky46/Control.lean",
+  150
+ ],
+ "Lucky46.Counts": [
+  "def",
+  "Lucky46/Count.lean",
+  8
+ ],
+ "Lucky46.Counts.unique": [
+  "theorem",
+  "Lucky46/Count.lean",
+  15
+ ],
+ "Lucky46.Counts.change": [
+  "theorem",
+  "Lucky46/Count.lean",
+  20
+ ],
+ "Lucky46.Counts.none": [
+  "theorem",
+  "Lucky46/Count.lean",
+  24
+ ],
+ "Lucky46.Counts.single": [
+  "theorem",
+  "Lucky46/Count.lean",
+  26
+ ],
+ "Lucky46.Counts.add": [
+  "theorem",
+  "Lucky46/Count.lean",
+  29
+ ],
+ "Lucky46.Counts.prod": [
+  "theorem",
+  "Lucky46/Count.lean",
+  37
+ ],
+ "Lucky46.Counts.map": [
+  "theorem",
+  "Lucky46/Count.lean",
+  44
+ ],
+ "Lucky46.Counts.guard": [
+  "theorem",
+  "Lucky46/Count.lean",
+  51
+ ],
+ "Lucky46.Counts.sum": [
+  "theorem",
+  "Lucky46/Count.lean",
+  57
+ ],
+ "Lucky46.Bin": [
+  "inductive",
+  "Lucky46/Digits.lean",
+  7
+ ],
+ "Lucky46.Bin.meaning": [
+  "def",
+  "Lucky46/Digits.lean",
+  10
+ ],
+ "Lucky46.shiftUnary": [
+  "def",
+  "Lucky46/Digits.lean",
+  16
+ ],
+ "Lucky46.shift_spec": [
+  "lemma",
+  "Lucky46/Digits.lean",
+  22
+ ],
+ "Lucky46.Bin.perform": [
+  "def",
+  "Lucky46/Digits.lean",
+  29
+ ],
+ "Lucky46.Bin.perform_spec": [
+  "theorem",
+  "Lucky46/Digits.lean",
+  40
+ ],
+ "Lucky46.Bin.perform_cost": [
+  "theorem",
+  "Lucky46/Digits.lean",
+  44
+ ],
+ "Lucky46.Reg": [
+  "inductive",
+  "Lucky46/Digits.lean",
+  48
+ ],
+ "Lucky46.Env": [
+  "abbrev",
+  "Lucky46/Digits.lean",
+  51
+ ],
+ "Lucky46.initial": [
+  "def",
+  "Lucky46/Digits.lean",
+  53
+ ],
+ "Lucky46.bindReg": [
+  "def",
+  "Lucky46/Digits.lean",
+  61
+ ],
+ "Lucky46.Small": [
+  "def",
+  "Lucky46/Digits.lean",
+  62
+ ],
+ "Lucky46.initial_small": [
+  "lemma",
+  "Lucky46/Digits.lean",
+  64
+ ],
+ "Lucky46.Small.put_le": [
+  "lemma",
+  "Lucky46/Digits.lean",
+  70
+ ],
+ "Lucky46.unary_room": [
+  "theorem",
+  "Lucky46/Digits.lean",
+  78
+ ],
+ "Lucky46.guardCost": [
+  "def",
+  "Lucky46/Dispatch.lean",
+  6
+ ],
+ "Lucky46.accessCost": [
+  "def",
+  "Lucky46/Dispatch.lean",
+  9
+ ],
+ "Lucky46.opTicks": [
+  "def",
+  "Lucky46/Dispatch.lean",
+  16
+ ],
+ "Lucky46.opLimit": [
+  "def",
+  "Lucky46/Dispatch.lean",
+  21
+ ],
+ "Lucky46.opBill": [
+  "def",
+  "Lucky46/Dispatch.lean",
+  27
+ ],
+ "Lucky46.codeBill": [
+  "def",
+  "Lucky46/Dispatch.lean",
+  30
+ ],
+ "Lucky46.guardCost_bound": [
+  "lemma",
+  "Lucky46/Dispatch.lean",
+  35
+ ],
+ "Lucky46.probe_bound": [
+  "lemma",
+  "Lucky46/Dispatch.lean",
+  39
+ ],
+ "Lucky46.access_bound": [
+  "lemma",
+  "Lucky46/Dispatch.lean",
+  44
+ ],
+ "Lucky46.opTicks_bound": [
+  "lemma",
+  "Lucky46/Dispatch.lean",
+  60
+ ],
+ "Lucky46.codeBill_bound": [
+  "theorem",
+  "Lucky46/Dispatch.lean",
+  64
+ ],
+ "Lucky46.charged_arithmetic": [
+  "theorem",
+  "Lucky46/Dispatch.lean",
+  76
+ ],
+ "Lucky46.Statement": [
+  "def",
+  "Lucky46/Edition.lean",
+  7
+ ],
+ "Lucky46.verified": [
+  "theorem",
+  "Lucky46/Edition.lean",
+  27
+ ],
+ "Lucky46.joint_cell": [
+  "theorem",
+  "Lucky46/Edition.lean",
+  34
+ ],
+ "Lucky46.width": [
+  "def",
+  "Lucky46/Execute.lean",
+  6
+ ],
+ "Lucky46.count_fits": [
+  "lemma",
+  "Lucky46/Execute.lean",
+  8
+ ],
+ "Lucky46.index_fits": [
+  "lemma",
+  "Lucky46/Execute.lean",
+  11
+ ],
+ "Lucky46.Op.binary": [
+  "def",
+  "Lucky46/Execute.lean",
+  18
+ ],
+ "Lucky46.execute": [
+  "def",
+  "Lucky46/Execute.lean",
+  27
+ ],
+ "Lucky46.Fits": [
+  "def",
+  "Lucky46/Execute.lean",
+  37
+ ],
+ "Lucky46.agrees_fits": [
+  "lemma",
+  "Lucky46/Execute.lean",
+  39
+ ],
+ "Lucky46.Op.binary_exact": [
+  "lemma",
+  "Lucky46/Execute.lean",
+  47
+ ],
+ "Lucky46.run_cons": [
+  "lemma",
+  "Lucky46/Execute.lean",
+  58
+ ],
+ "Lucky46.execute_exact": [
+  "theorem",
+  "Lucky46/Execute.lean",
+  61
+ ],
+ "Lucky46.execute_plan": [
+  "theorem",
+  "Lucky46/Execute.lean",
+  72
+ ],
+ "Lucky46.bitStep": [
+  "def",
+  "Lucky46/Execute.lean",
+  78
+ ],
+ "Lucky46.bitTable": [
+  "def",
+  "Lucky46/Execute.lean",
+  81
+ ],
+ "Lucky46.bitTable_correct": [
+  "theorem",
+  "Lucky46/Execute.lean",
+  84
+ ],
+ "Lucky46.Expr": [
+  "inductive",
+  "Lucky46/Expr.lean",
+  7
+ ],
+ "Lucky46.Expr.val": [
+  "def",
+  "Lucky46/Expr.lean",
+  16
+ ],
+ "Lucky46.Expr.size": [
+  "def",
+  "Lucky46/Expr.lean",
+  22
+ ],
+ "Lucky46.Expr.factor": [
+  "def",
+  "Lucky46/Expr.lean",
+  28
+ ],
+ "Lucky46.Expr.factor_pos": [
+  "lemma",
+  "Lucky46/Expr.lean",
+  34
+ ],
+ "Lucky46.Expr.val_le": [
+  "lemma",
+  "Lucky46/Expr.lean",
+  42
+ ],
+ "Lucky46.Expr.fits": [
+  "lemma",
+  "Lucky46/Expr.lean",
+  57
+ ],
+ "Lucky46.Expr.unit": [
+  "def",
+  "Lucky46/Expr.lean",
+  62
+ ],
+ "Lucky46.Expr.meter": [
+  "def",
+  "Lucky46/Expr.lean",
+  64
+ ],
+ "Lucky46.Expr.meter_exact": [
+  "theorem",
+  "Lucky46/Expr.lean",
+  78
+ ],
+ "Lucky46.Expr.meter_bound": [
+  "theorem",
+  "Lucky46/Expr.lean",
+  81
+ ],
+ "Lucky46.iv": [
+  "def",
+  "Lucky46/Four.lean",
+  7
+ ],
+ "Lucky46.branch_count": [
+  "lemma",
+  "Lucky46/Four.lean",
+  24
+ ],
+ "Lucky46.iv_counts": [
+  "theorem",
+  "Lucky46/Four.lean",
+  40
+ ],
+ "Lucky46.four": [
+  "theorem",
+  "Lucky46/Four.lean",
+  65
+ ],
+ "Lucky46.marks": [
+  "def",
+  "Lucky46/Input.lean",
+  7
+ ],
+ "Lucky46.wordTemplate": [
+  "def",
+  "Lucky46/Input.lean",
+  8
+ ],
+ "Lucky46.template_length": [
+  "theorem",
+  "Lucky46/Input.lean",
+  11
+ ],
+ "Lucky46.inputPass": [
+  "def",
+  "Lucky46/Input.lean",
+  18
+ ],
+ "Lucky46.inputPass_exact": [
+  "theorem",
+  "Lucky46/Input.lean",
+  24
+ ],
+ "Lucky46.inputPass_ticks": [
+  "theorem",
+  "Lucky46/Input.lean",
+  30
+ ],
+ "Lucky46.inputCost": [
+  "def",
+  "Lucky46/Input.lean",
+  36
+ ],
+ "Lucky46.readMask": [
+  "def",
+  "Lucky46/Input.lean",
+  37
+ ],
+ "Lucky46.readMask_eq": [
+  "theorem",
+  "Lucky46/Input.lean",
+  38
+ ],
+ "Lucky46.stream": [
+  "def",
+  "Lucky46/Input.lean",
+  41
+ ],
+ "Lucky46.stream_eq": [
+  "theorem",
+  "Lucky46/Input.lean",
+  48
+ ],
+ "Lucky46.pivotOK": [
+  "def",
+  "Lucky46/Interfaces.lean",
+  7
+ ],
+ "Lucky46.compat_left": [
+  "lemma",
+  "Lucky46/Interfaces.lean",
+  10
+ ],
+ "Lucky46.compat_right": [
+  "lemma",
+  "Lucky46/Interfaces.lean",
+  20
+ ],
+ "Lucky46.compat_start": [
+  "lemma",
+  "Lucky46/Interfaces.lean",
+  30
+ ],
+ "Lucky46.eligible_split": [
+  "theorem",
+  "Lucky46/Interfaces.lean",
+  35
+ ],
+ "Lucky46.extra": [
+  "def",
+  "Lucky46/Interfaces.lean",
+  43
+ ],
+ "Lucky46.left_cut": [
+  "lemma",
+  "Lucky46/Interfaces.lean",
+  46
+ ],
+ "Lucky46.right_cut": [
+  "lemma",
+  "Lucky46/Interfaces.lean",
+  55
+ ],
+ "Lucky46.D_split": [
+  "theorem",
+  "Lucky46/Interfaces.lean",
+  64
+ ],
+ "Lucky46.Span": [
+  "def",
+  "Lucky46/Intervals.lean",
+  7
+ ],
+ "Lucky46.Span.length": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  11
+ ],
+ "Lucky46.Span.nodup": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  14
+ ],
+ "Lucky46.mem_span": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  17
+ ],
+ "Lucky46.Span.low_subset": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  25
+ ],
+ "Lucky46.Span.low": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  42
+ ],
+ "Lucky46.pivot": [
+  "def",
+  "Lucky46/Intervals.lean",
+  53
+ ],
+ "Lucky46.base": [
+  "def",
+  "Lucky46/Intervals.lean",
+  54
+ ],
+ "Lucky46.startL": [
+  "def",
+  "Lucky46/Intervals.lean",
+  55
+ ],
+ "Lucky46.startR": [
+  "def",
+  "Lucky46/Intervals.lean",
+  56
+ ],
+ "Lucky46.pivot_perm": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  58
+ ],
+ "Lucky46.pivot_mem": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  65
+ ],
+ "Lucky46.around_pivot": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  68
+ ],
+ "Lucky46.extremes": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  73
+ ],
+ "Lucky46.split_span": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  79
+ ],
+ "Lucky46.join_span_low": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  89
+ ],
+ "Lucky46.join_span": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  92
+ ],
+ "Lucky46.join_sep": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  100
+ ],
+ "Lucky46.pivot_unique": [
+  "lemma",
+  "Lucky46/Intervals.lean",
+  107
+ ],
+ "Lucky46.layerCount": [
+  "def",
+  "Lucky46/Layers.lean",
+  5
+ ],
+ "Lucky46.State": [
+  "structure",
+  "Lucky46/Layers.lean",
+  9
+ ],
+ "Lucky46.populate": [
+  "def",
+  "Lucky46/Layers.lean",
+  13
+ ],
+ "Lucky46.keys_valid": [
+  "lemma",
+  "Lucky46/Layers.lean",
+  25
+ ],
+ "Lucky46.populate_eq": [
+  "theorem",
+  "Lucky46/Layers.lean",
+  30
+ ],
+ "Lucky46.populate_capacity": [
+  "theorem",
+  "Lucky46/Layers.lean",
+  39
+ ],
+ "Lucky46.populate_cost": [
+  "theorem",
+  "Lucky46/Layers.lean",
+  44
+ ],
+ "Lucky46.populate_accurate": [
+  "theorem",
+  "Lucky46/Layers.lean",
+  62
+ ],
+ "Lucky46.all_records": [
+  "theorem",
+  "Lucky46/Layers.lean",
+  67
+ ],
+ "Lucky46.Bill": [
+  "structure",
+  "Lucky46/Ledger.lean",
+  7
+ ],
+ "Lucky46.Bill.empty": [
+  "def",
+  "Lucky46/Ledger.lean",
+  15
+ ],
+ "Lucky46.Bill.block": [
+  "def",
+  "Lucky46/Ledger.lean",
+  20
+ ],
+ "Lucky46.Bill.seq": [
+  "def",
+  "Lucky46/Ledger.lean",
+  22
+ ],
+ "Lucky46.Bill.release": [
+  "def",
+  "Lucky46/Ledger.lean",
+  26
+ ],
+ "Lucky46.Bill.chain": [
+  "def",
+  "Lucky46/Ledger.lean",
+  28
+ ],
+ "Lucky46.Bill.Within": [
+  "def",
+  "Lucky46/Ledger.lean",
+  32
+ ],
+ "Lucky46.Bill.block_le": [
+  "lemma",
+  "Lucky46/Ledger.lean",
+  36
+ ],
+ "Lucky46.Bill.Within.weaken": [
+  "lemma",
+  "Lucky46/Ledger.lean",
+  41
+ ],
+ "Lucky46.Bill.Within.seq": [
+  "lemma",
+  "Lucky46/Ledger.lean",
+  44
+ ],
+ "Lucky46.Bill.Within.reuse": [
+  "lemma",
+  "Lucky46/Ledger.lean",
+  49
+ ],
+ "Lucky46.Bill.Within.release": [
+  "lemma",
+  "Lucky46/Ledger.lean",
+  54
+ ],
+ "Lucky46.Bill.chain_le": [
+  "lemma",
+  "Lucky46/Ledger.lean",
+  59
+ ],
+ "Lucky46.packetBits": [
+  "def",
+  "Lucky46/Ledger.lean",
+  73
+ ],
+ "Lucky46.recordBits": [
+  "def",
+  "Lucky46/Ledger.lean",
+  74
+ ],
+ "Lucky46.scanCost": [
+  "def",
+  "Lucky46/Ledger.lean",
+  75
+ ],
+ "Lucky46.headerCost": [
+  "def",
+  "Lucky46/Ledger.lean",
+  79
+ ],
+ "Lucky46.startup": [
+  "def",
+  "Lucky46/Machine.lean",
+  7
+ ],
+ "Lucky46.startTime": [
+  "def",
+  "Lucky46/Machine.lean",
+  12
+ ],
+ "Lucky46.startKeep": [
+  "def",
+  "Lucky46/Machine.lean",
+  14
+ ],
+ "Lucky46.startSpace": [
+  "def",
+  "Lucky46/Machine.lean",
+  15
+ ],
+ "Lucky46.startup_bound": [
+  "theorem",
+  "Lucky46/Machine.lean",
+  17
+ ],
+ "Lucky46.extractTime": [
+  "def",
+  "Lucky46/Machine.lean",
+  22
+ ],
+ "Lucky46.outputBill": [
+  "def",
+  "Lucky46/Machine.lean",
+  24
+ ],
+ "Lucky46.rowTime": [
+  "def",
+  "Lucky46/Machine.lean",
+  27
+ ],
+ "Lucky46.rowKeep": [
+  "def",
+  "Lucky46/Machine.lean",
+  29
+ ],
+ "Lucky46.rowSpace": [
+  "def",
+  "Lucky46/Machine.lean",
+  30
+ ],
+ "Lucky46.Report": [
+  "structure",
+  "Lucky46/Machine.lean",
+  32
+ ],
+ "Lucky46.BinaryRow": [
+  "abbrev",
+  "Lucky46/Machine.lean",
+  36
+ ],
+ "Lucky46.report": [
+  "def",
+  "Lucky46/Machine.lean",
+  38
+ ],
+ "Lucky46.report_cost": [
+  "theorem",
+  "Lucky46/Machine.lean",
+  47
+ ],
+ "Lucky46.machine": [
+  "def",
+  "Lucky46/Machine.lean",
+  62
+ ],
+ "Lucky46.totalTime": [
+  "def",
+  "Lucky46/Machine.lean",
+  66
+ ],
+ "Lucky46.totalKeep": [
+  "def",
+  "Lucky46/Machine.lean",
+  67
+ ],
+ "Lucky46.extraSpace": [
+  "def",
+  "Lucky46/Machine.lean",
+  68
+ ],
+ "Lucky46.peakSpace": [
+  "def",
+  "Lucky46/Machine.lean",
+  69
+ ],
+ "Lucky46.machine_cost": [
+  "theorem",
+  "Lucky46/Machine.lean",
+  71
+ ],
+ "Lucky46.machine_eq": [
+  "theorem",
+  "Lucky46/Machine.lean",
+  79
+ ],
+ "Lucky46.Addr": [
+  "structure",
+  "Lucky46/Memory.lean",
+  6
+ ],
+ "Lucky46.inside": [
+  "def",
+  "Lucky46/Memory.lean",
+  13
+ ],
+ "Lucky46.Valuation": [
+  "abbrev",
+  "Lucky46/Memory.lean",
+  14
+ ],
+ "Lucky46.Layer": [
+  "abbrev",
+  "Lucky46/Memory.lean",
+  15
+ ],
+ "Lucky46.Store": [
+  "abbrev",
+  "Lucky46/Memory.lean",
+  16
+ ],
+ "Lucky46.readCell": [
+  "def",
+  "Lucky46/Memory.lean",
+  18
+ ],
+ "Lucky46.fill": [
+  "def",
+  "Lucky46/Memory.lean",
+  24
+ ],
+ "Lucky46.build": [
+  "def",
+  "Lucky46/Memory.lean",
+  29
+ ],
+ "Lucky46.build_length": [
+  "lemma",
+  "Lucky46/Memory.lean",
+  37
+ ],
+ "Lucky46.read_old": [
+  "lemma",
+  "Lucky46/Memory.lean",
+  42
+ ],
+ "Lucky46.read_new": [
+  "lemma",
+  "Lucky46/Memory.lean",
+  46
+ ],
+ "Lucky46.Agrees": [
+  "def",
+  "Lucky46/Memory.lean",
+  52
+ ],
+ "Lucky46.build_correct": [
+  "theorem",
+  "Lucky46/Memory.lean",
+  55
+ ],
+ "Lucky46.cells": [
+  "def",
+  "Lucky46/Memory.lean",
+  73
+ ],
+ "Lucky46.build_cells": [
+  "lemma",
+  "Lucky46/Memory.lean",
+  76
+ ],
+ "Lucky46.need": [
+  "def",
+  "Lucky46/MonoEdge.lean",
+  7
+ ],
+ "Lucky46.after": [
+  "def",
+  "Lucky46/MonoEdge.lean",
+  9
+ ],
+ "Lucky46.pre_eligible": [
+  "lemma",
+  "Lucky46/MonoEdge.lean",
+  11
+ ],
+ "Lucky46.link_eligible": [
+  "lemma",
+  "Lucky46/MonoEdge.lean",
+  16
+ ],
+ "Lucky46.order_join": [
+  "lemma",
+  "Lucky46/MonoEdge.lean",
+  28
+ ],
+ "Lucky46.eligible_cut": [
+  "lemma",
+  "Lucky46/MonoEdge.lean",
+  38
+ ],
+ "Lucky46.pivot_insert": [
+  "lemma",
+  "Lucky46/MonoEdge.lean",
+  44
+ ],
+ "Lucky46.edges": [
+  "def",
+  "Lucky46/MonoEdge.lean",
+  54
+ ],
+ "Lucky46.edges_zero": [
+  "lemma",
+  "Lucky46/MonoEdge.lean",
+  57
+ ],
+ "Lucky46.edges_cons": [
+  "theorem",
+  "Lucky46/MonoEdge.lean",
+  60
+ ],
+ "Lucky46.edges_insert": [
+  "lemma",
+  "Lucky46/MonoEdge.lean",
+  69
+ ],
+ "Lucky46.suffixV": [
+  "def",
+  "Lucky46/MonoPlan.lean",
+  5
+ ],
+ "Lucky46.leading": [
+  "def",
+  "Lucky46/MonoPlan.lean",
+  8
+ ],
+ "Lucky46.suffix_succ": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  12
+ ],
+ "Lucky46.suffix_length": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  18
+ ],
+ "Lucky46.suffix_sorted": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  21
+ ],
+ "Lucky46.suffix_full": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  26
+ ],
+ "Lucky46.mcOp": [
+  "def",
+  "Lucky46/MonoPlan.lean",
+  29
+ ],
+ "Lucky46.mcPlan": [
+  "def",
+  "Lucky46/MonoPlan.lean",
+  35
+ ],
+ "Lucky46.mcSpec": [
+  "def",
+  "Lucky46/MonoPlan.lean",
+  40
+ ],
+ "Lucky46.mcOp_safe": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  43
+ ],
+ "Lucky46.mcPlan_safe": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  51
+ ],
+ "Lucky46.mcPlan_length": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  61
+ ],
+ "Lucky46.gate_iff": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  71
+ ],
+ "Lucky46.mcOp_exact": [
+  "lemma",
+  "Lucky46/MonoPlan.lean",
+  74
+ ],
+ "Lucky46.mcPlan_exact": [
+  "theorem",
+  "Lucky46/MonoPlan.lean",
+  99
+ ],
+ "Lucky46.prior_asymm": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  7
+ ],
+ "Lucky46.prior_trans": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  10
+ ],
+ "Lucky46.prior_nodup": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  13
+ ],
+ "Lucky46.before_all": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  16
+ ],
+ "Lucky46.left_sorted": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  22
+ ],
+ "Lucky46.triple_insert": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  32
+ ],
+ "Lucky46.insert_safe": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  47
+ ],
+ "Lucky46.mono_insert_iff": [
+  "theorem",
+  "Lucky46/MonoSplit.lean",
+  57
+ ],
+ "Lucky46.wait_bound": [
+  "lemma",
+  "Lucky46/MonoSplit.lean",
+  65
+ ],
+ "Lucky46.allowed": [
+  "def",
+  "Lucky46/Next.lean",
+  5
+ ],
+ "Lucky46.newQ": [
+  "def",
+  "Lucky46/Next.lean",
+  13
+ ],
+ "Lucky46.newF": [
+  "def",
+  "Lucky46/Next.lean",
+  14
+ ],
+ "Lucky46.newC": [
+  "def",
+  "Lucky46/Next.lean",
+  15
+ ],
+ "Lucky46.Insert": [
+  "def",
+  "Lucky46/Next.lean",
+  17
+ ],
+ "Lucky46.Child": [
+  "def",
+  "Lucky46/Next.lean",
+  19
+ ],
+ "Lucky46.Next": [
+  "def",
+  "Lucky46/Next.lean",
+  22
+ ],
+ "Lucky46.residual_cut": [
+  "theorem",
+  "Lucky46/Next.lean",
+  27
+ ],
+ "Lucky46.Insert_split": [
+  "lemma",
+  "Lucky46/Next.lean",
+  37
+ ],
+ "Lucky46.Child.len": [
+  "lemma",
+  "Lucky46/Next.lean",
+  40
+ ],
+ "Lucky46.inserted_perm": [
+  "lemma",
+  "Lucky46/Next.lean",
+  44
+ ],
+ "Lucky46.insert_inj": [
+  "lemma",
+  "Lucky46/Next.lean",
+  48
+ ],
+ "Lucky46.Next.unique": [
+  "lemma",
+  "Lucky46/Next.lean",
+  55
+ ],
+ "Lucky46.residual_partition": [
+  "theorem",
+  "Lucky46/Next.lean",
+  64
+ ],
+ "Lucky46.patterns": [
+  "def",
+  "Lucky46/Output.lean",
+  5
+ ],
+ "Lucky46.patterns_all": [
+  "theorem",
+  "Lucky46/Output.lean",
+  7
+ ],
+ "Lucky46.patterns_nodup": [
+  "theorem",
+  "Lucky46/Output.lean",
+  8
+ ],
+ "Lucky46.patterns_count": [
+  "theorem",
+  "Lucky46/Output.lean",
+  9
+ ],
+ "Lucky46.maskOf": [
+  "def",
+  "Lucky46/Output.lean",
+  11
+ ],
+ "Lucky46.maskOf_eq": [
+  "theorem",
+  "Lucky46/Output.lean",
+  13
+ ],
+ "Lucky46.rowOf": [
+  "def",
+  "Lucky46/Output.lean",
+  20
+ ],
+ "Lucky46.solve": [
+  "def",
+  "Lucky46/Output.lean",
+  24
+ ],
+ "Lucky46.solve_keys": [
+  "theorem",
+  "Lucky46/Output.lean",
+  26
+ ],
+ "Lucky46.solve_rows": [
+  "theorem",
+  "Lucky46/Output.lean",
+  29
+ ],
+ "Lucky46.row_length": [
+  "lemma",
+  "Lucky46/Output.lean",
+  33
+ ],
+ "Lucky46.get_row": [
+  "lemma",
+  "Lucky46/Output.lean",
+  36
+ ],
+ "Lucky46.solve_exact": [
+  "theorem",
+  "Lucky46/Output.lean",
+  41
+ ],
+ "Lucky46.Packets.field": [
+  "def",
+  "Lucky46/Packets.lean",
+  8
+ ],
+ "Lucky46.Packets.readField": [
+  "def",
+  "Lucky46/Packets.lean",
+  13
+ ],
+ "Lucky46.Packets.field_length": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  20
+ ],
+ "Lucky46.Packets.read_field": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  25
+ ],
+ "Lucky46.Packets.coords": [
+  "def",
+  "Lucky46/Packets.lean",
+  35
+ ],
+ "Lucky46.Packets.readCoords": [
+  "def",
+  "Lucky46/Packets.lean",
+  37
+ ],
+ "Lucky46.Packets.within": [
+  "def",
+  "Lucky46/Packets.lean",
+  43
+ ],
+ "Lucky46.Packets.read_coords": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  45
+ ],
+ "Lucky46.Packets.frame": [
+  "def",
+  "Lucky46/Packets.lean",
+  53
+ ],
+ "Lucky46.Packets.blank": [
+  "def",
+  "Lucky46/Packets.lean",
+  57
+ ],
+ "Lucky46.Packets.encode": [
+  "def",
+  "Lucky46/Packets.lean",
+  59
+ ],
+ "Lucky46.Packets.unpack": [
+  "def",
+  "Lucky46/Packets.lean",
+  65
+ ],
+ "Lucky46.Packets.inspectPacket": [
+  "def",
+  "Lucky46/Packets.lean",
+  72
+ ],
+ "Lucky46.Packets.decode": [
+  "def",
+  "Lucky46/Packets.lean",
+  80
+ ],
+ "Lucky46.Packets.encode_length": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  82
+ ],
+ "Lucky46.Packets.inspect_frame": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  89
+ ],
+ "Lucky46.Packets.within_of_inside": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  98
+ ],
+ "Lucky46.Packets.inspect_append": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  103
+ ],
+ "Lucky46.Packets.decode_append": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  116
+ ],
+ "Lucky46.Packets.read_budget": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  121
+ ],
+ "Lucky46.Packets.decode_encode": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  127
+ ],
+ "Lucky46.Packets.stream": [
+  "def",
+  "Lucky46/Packets.lean",
+  132
+ ],
+ "Lucky46.Packets.stream_length": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  134
+ ],
+ "Lucky46.Packets.stream_write": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  139
+ ],
+ "Lucky46.Packets.writeLoop": [
+  "def",
+  "Lucky46/Packets.lean",
+  145
+ ],
+ "Lucky46.Packets.emitBits": [
+  "def",
+  "Lucky46/Packets.lean",
+  150
+ ],
+ "Lucky46.Packets.write_batch": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  158
+ ],
+ "Lucky46.Packets.emit_exact": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  167
+ ],
+ "Lucky46.Packets.direct_stream": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  180
+ ],
+ "Lucky46.Packets.otherWork": [
+  "def",
+  "Lucky46/Packets.lean",
+  185
+ ],
+ "Lucky46.Packets.batch_charge": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  195
+ ],
+ "Lucky46.Packets.work_split": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  203
+ ],
+ "Lucky46.Packets.write_budget": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  215
+ ],
+ "Lucky46.Packets.walk": [
+  "def",
+  "Lucky46/Packets.lean",
+  222
+ ],
+ "Lucky46.Packets.walk_flatMap": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  230
+ ],
+ "Lucky46.Packets.walk_stream": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  248
+ ],
+ "Lucky46.Packets.readStream": [
+  "def",
+  "Lucky46/Packets.lean",
+  255
+ ],
+ "Lucky46.Packets.read_stream": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  257
+ ],
+ "Lucky46.Packets.advance": [
+  "def",
+  "Lucky46/Packets.lean",
+  265
+ ],
+ "Lucky46.Packets.consume": [
+  "def",
+  "Lucky46/Packets.lean",
+  270
+ ],
+ "Lucky46.Packets.consume_stream": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  273
+ ],
+ "Lucky46.Packets.instructions_exact": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  281
+ ],
+ "Lucky46.Packets.cell_exact": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  294
+ ],
+ "Lucky46.Packets.direct_cell": [
+  "theorem",
+  "Lucky46/Packets.lean",
+  307
+ ],
+ "Lucky46.Vacant": [
+  "def",
+  "Lucky46/ParkingRun.lean",
+  6
+ ],
+ "Lucky46.Drive": [
+  "inductive",
+  "Lucky46/ParkingRun.lean",
+  9
+ ],
+ "Lucky46.locations": [
+  "def",
+  "Lucky46/ParkingRun.lean",
+  15
+ ],
+ "Lucky46.Arrived": [
+  "def",
+  "Lucky46/ParkingRun.lean",
+  17
+ ],
+ "Lucky46.Vacant.unique": [
+  "lemma",
+  "Lucky46/ParkingRun.lean",
+  22
+ ],
+ "Lucky46.Drive.deterministic": [
+  "theorem",
+  "Lucky46/ParkingRun.lean",
+  28
+ ],
+ "Lucky46.locations_succ": [
+  "lemma",
+  "Lucky46/ParkingRun.lean",
+  38
+ ],
+ "Lucky46.mem_locations": [
+  "lemma",
+  "Lucky46/ParkingRun.lean",
+  41
+ ],
+ "Lucky46.drive_iff": [
+  "lemma",
+  "Lucky46/ParkingRun.lean",
+  44
+ ],
+ "Lucky46.location_injective": [
+  "lemma",
+  "Lucky46/ParkingRun.lean",
+  72
+ ],
+ "Lucky46.eligible_drives": [
+  "lemma",
+  "Lucky46/ParkingRun.lean",
+  80
+ ],
+ "Lucky46.drive_eligible": [
+  "lemma",
+  "Lucky46/ParkingRun.lean",
+  107
+ ],
+ "Lucky46.arrived_iff": [
+  "theorem",
+  "Lucky46/ParkingRun.lean",
+  135
+ ],
+ "Lucky46.solve_parking": [
+  "theorem",
+  "Lucky46/ParkingRun.lean",
+  139
+ ],
+ "Lucky46.Pat": [
+  "inductive",
+  "Lucky46/Patterns.lean",
+  6
+ ],
+ "Lucky46.Matches": [
+  "def",
+  "Lucky46/Patterns.lean",
+  9
+ ],
+ "Lucky46.Avoid": [
+  "def",
+  "Lucky46/Patterns.lean",
+  18
+ ],
+ "Lucky46.D": [
+  "def",
+  "Lucky46/Patterns.lean",
+  21
+ ],
+ "Lucky46.cut": [
+  "def",
+  "Lucky46/Patterns.lean",
+  25
+ ],
+ "Lucky46.D_cons": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  29
+ ],
+ "Lucky46.Row": [
+  "def",
+  "Lucky46/Patterns.lean",
+  33
+ ],
+ "Lucky46.D_append": [
+  "theorem",
+  "Lucky46/Patterns.lean",
+  37
+ ],
+ "Lucky46.D_lt": [
+  "theorem",
+  "Lucky46/Patterns.lean",
+  50
+ ],
+ "Lucky46.Avoid.restrict": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  58
+ ],
+ "Lucky46.triple_append": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  61
+ ],
+ "Lucky46.splitPat": [
+  "def",
+  "Lucky46/Patterns.lean",
+  71
+ ],
+ "Lucky46.extreme": [
+  "def",
+  "Lucky46/Patterns.lean",
+  75
+ ],
+ "Lucky46.sep": [
+  "def",
+  "Lucky46/Patterns.lean",
+  77
+ ],
+ "Lucky46.match_split": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  79
+ ],
+ "Lucky46.extreme_asymm": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  84
+ ],
+ "Lucky46.sep_asymm": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  87
+ ],
+ "Lucky46.sep_of_ne": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  90
+ ],
+ "Lucky46.sep_forced": [
+  "theorem",
+  "Lucky46/Patterns.lean",
+  96
+ ],
+ "Lucky46.no_first_pivot": [
+  "lemma",
+  "Lucky46/Patterns.lean",
+  106
+ ],
+ "Lucky46.split_sufficient": [
+  "theorem",
+  "Lucky46/Patterns.lean",
+  114
+ ],
+ "Lucky46.avoid_split": [
+  "theorem",
+  "Lucky46/Patterns.lean",
+  132
+ ],
+ "Lucky46.Probes.unary": [
+  "def",
+  "Lucky46/Probes.lean",
+  13
+ ],
+ "Lucky46.Probes.unary_length": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  16
+ ],
+ "Lucky46.Probes.unary_read": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  20
+ ],
+ "Lucky46.Probes.FitsKey": [
+  "def",
+  "Lucky46/Probes.lean",
+  23
+ ],
+ "Lucky46.Probes.key": [
+  "def",
+  "Lucky46/Probes.lean",
+  25
+ ],
+ "Lucky46.Probes.key_length": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  28
+ ],
+ "Lucky46.Probes.key_eq": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  32
+ ],
+ "Lucky46.Probes.record": [
+  "def",
+  "Lucky46/Probes.lean",
+  48
+ ],
+ "Lucky46.Probes.pack": [
+  "def",
+  "Lucky46/Probes.lean",
+  50
+ ],
+ "Lucky46.Probes.record_length": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  52
+ ],
+ "Lucky46.Probes.record_room": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  56
+ ],
+ "Lucky46.Probes.pack_length": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  61
+ ],
+ "Lucky46.Probes.pack_room": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  64
+ ],
+ "Lucky46.Probes.compareKey": [
+  "def",
+  "Lucky46/Probes.lean",
+  72
+ ],
+ "Lucky46.Probes.compareKey_spec": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  79
+ ],
+ "Lucky46.Probes.compareKey_rest": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  94
+ ],
+ "Lucky46.Probes.selectWord": [
+  "def",
+  "Lucky46/Probes.lean",
+  105
+ ],
+ "Lucky46.Probes.selectWord_spec": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  112
+ ],
+ "Lucky46.Probes.selectWord_rest": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  129
+ ],
+ "Lucky46.Probes.Cursor": [
+  "abbrev",
+  "Lucky46/Probes.lean",
+  139
+ ],
+ "Lucky46.Probes.visit": [
+  "def",
+  "Lucky46/Probes.lean",
+  143
+ ],
+ "Lucky46.Probes.visit_rest": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  148
+ ],
+ "Lucky46.Probes.visitTicks": [
+  "def",
+  "Lucky46/Probes.lean",
+  152
+ ],
+ "Lucky46.Probes.visit_le": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  154
+ ],
+ "Lucky46.Probes.visit_spec": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  158
+ ],
+ "Lucky46.Probes.sweep": [
+  "def",
+  "Lucky46/Probes.lean",
+  171
+ ],
+ "Lucky46.Probes.FitsTape": [
+  "def",
+  "Lucky46/Probes.lean",
+  181
+ ],
+ "Lucky46.Probes.sweep_spec": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  183
+ ],
+ "Lucky46.Probes.bitProbe": [
+  "def",
+  "Lucky46/Probes.lean",
+  209
+ ],
+ "Lucky46.Probes.bitProbe_eq": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  213
+ ],
+ "Lucky46.Probes.probe_range": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  220
+ ],
+ "Lucky46.Probes.bitProbe_correct": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  230
+ ],
+ "Lucky46.Probes.key_fits": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  237
+ ],
+ "Lucky46.Probes.populate_fits": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  243
+ ],
+ "Lucky46.Probes.packedTable": [
+  "def",
+  "Lucky46/Probes.lean",
+  249
+ ],
+ "Lucky46.Probes.table_room": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  252
+ ],
+ "Lucky46.Probes.packedTable_succ": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  257
+ ],
+ "Lucky46.Probes.fetch": [
+  "def",
+  "Lucky46/Probes.lean",
+  263
+ ],
+ "Lucky46.Probes.ValidFetch": [
+  "def",
+  "Lucky46/Probes.lean",
+  266
+ ],
+ "Lucky46.Probes.valid_fetch": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  274
+ ],
+ "Lucky46.Probes.instruction_fetch": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  285
+ ],
+ "Lucky46.Probes.output_fetch": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  297
+ ],
+ "Lucky46.Probes.emit": [
+  "def",
+  "Lucky46/Probes.lean",
+  303
+ ],
+ "Lucky46.Probes.emit_eq": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  309
+ ],
+ "Lucky46.Probes.emit_bill": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  314
+ ],
+ "Lucky46.Probes.packedRead": [
+  "def",
+  "Lucky46/Probes.lean",
+  326
+ ],
+ "Lucky46.Probes.packed_agrees": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  329
+ ],
+ "Lucky46.Probes.packedCell": [
+  "def",
+  "Lucky46/Probes.lean",
+  334
+ ],
+ "Lucky46.Probes.packedCell_eq": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  339
+ ],
+ "Lucky46.Probes.packedBuild": [
+  "def",
+  "Lucky46/Probes.lean",
+  348
+ ],
+ "Lucky46.Probes.packedBuild_eq": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  354
+ ],
+ "Lucky46.Probes.packedRow": [
+  "def",
+  "Lucky46/Probes.lean",
+  368
+ ],
+ "Lucky46.Probes.packedRow_eq": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  373
+ ],
+ "Lucky46.Probes.packedResult": [
+  "def",
+  "Lucky46/Probes.lean",
+  380
+ ],
+ "Lucky46.Probes.packedResult_eq": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  382
+ ],
+ "Lucky46.Probes.packedAccess": [
+  "def",
+  "Lucky46/Probes.lean",
+  386
+ ],
+ "Lucky46.Probes.packedAccess_le": [
+  "theorem",
+  "Lucky46/Probes.lean",
+  394
+ ],
+ "Lucky46.Op": [
+  "inductive",
+  "Lucky46/Program.lean",
+  6
+ ],
+ "Lucky46.Code": [
+  "abbrev",
+  "Lucky46/Program.lean",
+  13
+ ],
+ "Lucky46.gate": [
+  "def",
+  "Lucky46/Program.lean",
+  15
+ ],
+ "Lucky46.Op.value": [
+  "def",
+  "Lucky46/Program.lean",
+  17
+ ],
+ "Lucky46.Op.safe": [
+  "def",
+  "Lucky46/Program.lean",
+  23
+ ],
+ "Lucky46.run": [
+  "def",
+  "Lucky46/Program.lean",
+  28
+ ],
+ "Lucky46.Safe": [
+  "def",
+  "Lucky46/Program.lean",
+  29
+ ],
+ "Lucky46.batch": [
+  "def",
+  "Lucky46/Program.lean",
+  30
+ ],
+ "Lucky46.run_batch": [
+  "lemma",
+  "Lucky46/Program.lean",
+  34
+ ],
+ "Lucky46.length_batch": [
+  "lemma",
+  "Lucky46/Program.lean",
+  42
+ ],
+ "Lucky46.safe_batch": [
+  "lemma",
+  "Lucky46/Program.lean",
+  50
+ ],
+ "Lucky46.run_congr": [
+  "lemma",
+  "Lucky46/Program.lean",
+  55
+ ],
+ "Lucky46.Tag": [
+  "inductive",
+  "Lucky46/Recipe.lean",
+  5
+ ],
+ "Lucky46.pack": [
+  "def",
+  "Lucky46/Recipe.lean",
+  7
+ ],
+ "Lucky46.Recipe": [
+  "inductive",
+  "Lucky46/Recipe.lean",
+  15
+ ],
+ "Lucky46.Recipe.gen": [
+  "def",
+  "Lucky46/Recipe.lean",
+  23
+ ],
+ "Lucky46.Recipe.checked": [
+  "def",
+  "Lucky46/Recipe.lean",
+  29
+ ],
+ "Lucky46.Recipe.depth": [
+  "def",
+  "Lucky46/Recipe.lean",
+  34
+ ],
+ "Lucky46.Recipe.mass": [
+  "def",
+  "Lucky46/Recipe.lean",
+  40
+ ],
+ "Lucky46.Recipe.work": [
+  "def",
+  "Lucky46/Recipe.lean",
+  45
+ ],
+ "Lucky46.Recipe.args_bound": [
+  "lemma",
+  "Lucky46/Recipe.lean",
+  58
+ ],
+ "Lucky46.Recipe.once": [
+  "lemma",
+  "Lucky46/Recipe.lean",
+  68
+ ],
+ "Lucky46.Recipe.work_bound": [
+  "theorem",
+  "Lucky46/Recipe.lean",
+  71
+ ],
+ "Lucky46.Residual": [
+  "def",
+  "Lucky46/Residual.lean",
+  7
+ ],
+ "Lucky46.residual_nil": [
+  "lemma",
+  "Lucky46/Residual.lean",
+  13
+ ],
+ "Lucky46.head_revs": [
+  "lemma",
+  "Lucky46/Residual.lean",
+  20
+ ],
+ "Lucky46.head_sorted": [
+  "lemma",
+  "Lucky46/Residual.lean",
+  24
+ ],
+ "Lucky46.head_avoid": [
+  "lemma",
+  "Lucky46/Residual.lean",
+  33
+ ],
+ "Lucky46.residual_head": [
+  "theorem",
+  "Lucky46/Residual.lean",
+  38
+ ],
+ "Lucky46.bump": [
+  "def",
+  "Lucky46/Residual.lean",
+  50
+ ],
+ "Lucky46.jumpOK": [
+  "def",
+  "Lucky46/Residual.lean",
+  52
+ ],
+ "Lucky46.shifted": [
+  "lemma",
+  "Lucky46/Residual.lean",
+  55
+ ],
+ "Lucky46.residual_jump": [
+  "theorem",
+  "Lucky46/Residual.lean",
+  62
+ ],
+ "Lucky46.Expr.bounded": [
+  "def",
+  "Lucky46/SafeControl.lean",
+  7
+ ],
+ "Lucky46.Expr.all_bounded": [
+  "theorem",
+  "Lucky46/SafeControl.lean",
+  16
+ ],
+ "Lucky46.Recipe.bounded": [
+  "def",
+  "Lucky46/SafeControl.lean",
+  28
+ ],
+ "Lucky46.Recipe.all_bounded": [
+  "theorem",
+  "Lucky46/SafeControl.lean",
+  35
+ ],
+ "Lucky46.address_safety": [
+  "theorem",
+  "Lucky46/SafeControl.lean",
+  49
+ ],
+ "Lucky46.shift_bounded": [
+  "theorem",
+  "Lucky46/SafeControl.lean",
+  56
+ ],
+ "Lucky46.RippleSafe": [
+  "def",
+  "Lucky46/SafeData.lean",
+  5
+ ],
+ "Lucky46.safe_ripple": [
+  "theorem",
+  "Lucky46/SafeData.lean",
+  11
+ ],
+ "Lucky46.SchoolSafe": [
+  "def",
+  "Lucky46/SafeData.lean",
+  23
+ ],
+ "Lucky46.safe_school": [
+  "theorem",
+  "Lucky46/SafeData.lean",
+  31
+ ],
+ "Lucky46.Op.inRange": [
+  "def",
+  "Lucky46/SafeData.lean",
+  42
+ ],
+ "Lucky46.op_range": [
+  "theorem",
+  "Lucky46/SafeData.lean",
+  51
+ ],
+ "Lucky46.ProgramSafe": [
+  "def",
+  "Lucky46/SafeData.lean",
+  63
+ ],
+ "Lucky46.program_range": [
+  "theorem",
+  "Lucky46/SafeData.lean",
+  70
+ ],
+ "Lucky46.AtCell": [
+  "def",
+  "Lucky46/SafeData.lean",
+  84
+ ],
+ "Lucky46.at_cell": [
+  "theorem",
+  "Lucky46/SafeData.lean",
+  94
+ ],
+ "Lucky46.loop_cells": [
+  "theorem",
+  "Lucky46/SafeData.lean",
+  106
+ ],
+ "Lucky46.plan": [
+  "def",
+  "Lucky46/Schedule.lean",
+  5
+ ],
+ "Lucky46.spec": [
+  "def",
+  "Lucky46/Schedule.lean",
+  13
+ ],
+ "Lucky46.root": [
+  "def",
+  "Lucky46/Schedule.lean",
+  21
+ ],
+ "Lucky46.plan_safe": [
+  "theorem",
+  "Lucky46/Schedule.lean",
+  26
+ ],
+ "Lucky46.plan_length": [
+  "theorem",
+  "Lucky46/Schedule.lean",
+  29
+ ],
+ "Lucky46.plan_exact": [
+  "theorem",
+  "Lucky46/Schedule.lean",
+  33
+ ],
+ "Lucky46.ivSpec_bound": [
+  "lemma",
+  "Lucky46/Schedule.lean",
+  37
+ ],
+ "Lucky46.mcSpec_bound": [
+  "lemma",
+  "Lucky46/Schedule.lean",
+  44
+ ],
+ "Lucky46.spec_bound": [
+  "theorem",
+  "Lucky46/Schedule.lean",
+  50
+ ],
+ "Lucky46.root_inside": [
+  "lemma",
+  "Lucky46/Schedule.lean",
+  54
+ ],
+ "Lucky46.spec_root": [
+  "lemma",
+  "Lucky46/Schedule.lean",
+  58
+ ],
+ "Lucky46.step_correct": [
+  "lemma",
+  "Lucky46/Schedule.lean",
+  62
+ ],
+ "Lucky46.table": [
+  "def",
+  "Lucky46/Schedule.lean",
+  66
+ ],
+ "Lucky46.table_correct": [
+  "theorem",
+  "Lucky46/Schedule.lean",
+  69
+ ],
+ "Lucky46.extract": [
+  "def",
+  "Lucky46/Schedule.lean",
+  73
+ ],
+ "Lucky46.extract_correct": [
+  "theorem",
+  "Lucky46/Schedule.lean",
+  76
+ ],
+ "Lucky46.revs": [
+  "def",
+  "Lucky46/Score.lean",
+  6
+ ],
+ "Lucky46.revs_up": [
+  "lemma",
+  "Lucky46/Score.lean",
+  13
+ ],
+ "Lucky46.revs_down": [
+  "lemma",
+  "Lucky46/Score.lean",
+  18
+ ],
+ "Lucky46.revs_le": [
+  "lemma",
+  "Lucky46/Score.lean",
+  31
+ ],
+ "Lucky46.revs_cons": [
+  "lemma",
+  "Lucky46/Score.lean",
+  40
+ ],
+ "Lucky46.revs_back": [
+  "lemma",
+  "Lucky46/Score.lean",
+  47
+ ],
+ "Lucky46.revs_insert": [
+  "lemma",
+  "Lucky46/Score.lean",
+  50
+ ],
+ "Lucky46.asBits": [
+  "def",
+  "Lucky46/Serialize.lean",
+  6
+ ],
+ "Lucky46.asNat": [
+  "def",
+  "Lucky46/Serialize.lean",
+  10
+ ],
+ "Lucky46.asBits_length": [
+  "theorem",
+  "Lucky46/Serialize.lean",
+  14
+ ],
+ "Lucky46.asBits_inverse": [
+  "theorem",
+  "Lucky46/Serialize.lean",
+  19
+ ],
+ "Lucky46.answer": [
+  "def",
+  "Lucky46/Serialize.lean",
+  27
+ ],
+ "Lucky46.answer_shape": [
+  "theorem",
+  "Lucky46/Serialize.lean",
+  30
+ ],
+ "Lucky46.coefficient_fits": [
+  "lemma",
+  "Lucky46/Serialize.lean",
+  40
+ ],
+ "Lucky46.answer_exact": [
+  "theorem",
+  "Lucky46/Serialize.lean",
+  45
+ ],
+ "Lucky46.pivotTest": [
+  "def",
+  "Lucky46/SplitPlan.lean",
+  5
+ ],
+ "Lucky46.ivOp": [
+  "def",
+  "Lucky46/SplitPlan.lean",
+  7
+ ],
+ "Lucky46.ivPlan": [
+  "def",
+  "Lucky46/SplitPlan.lean",
+  13
+ ],
+ "Lucky46.ivSpec": [
+  "def",
+  "Lucky46/SplitPlan.lean",
+  22
+ ],
+ "Lucky46.in_children": [
+  "lemma",
+  "Lucky46/SplitPlan.lean",
+  27
+ ],
+ "Lucky46.ivOp_safe": [
+  "lemma",
+  "Lucky46/SplitPlan.lean",
+  32
+ ],
+ "Lucky46.ivPlan_safe": [
+  "lemma",
+  "Lucky46/SplitPlan.lean",
+  39
+ ],
+ "Lucky46.ivPlan_length": [
+  "lemma",
+  "Lucky46/SplitPlan.lean",
+  53
+ ],
+ "Lucky46.ivOp_exact": [
+  "lemma",
+  "Lucky46/SplitPlan.lean",
+  71
+ ],
+ "Lucky46.ivPlan_exact": [
+  "theorem",
+  "Lucky46/SplitPlan.lean",
+  81
+ ],
+ "Lucky46.Tape": [
+  "abbrev",
+  "Lucky46/Tape.lean",
+  7
+ ],
+ "Lucky46.keys": [
+  "def",
+  "Lucky46/Tape.lean",
+  9
+ ],
+ "Lucky46.mem_keys": [
+  "lemma",
+  "Lucky46/Tape.lean",
+  16
+ ],
+ "Lucky46.keys_length": [
+  "lemma",
+  "Lucky46/Tape.lean",
+  20
+ ],
+ "Lucky46.recordTicks": [
+  "def",
+  "Lucky46/Tape.lean",
+  25
+ ],
+ "Lucky46.probe": [
+  "def",
+  "Lucky46/Tape.lean",
+  27
+ ],
+ "Lucky46.probe_ticks": [
+  "theorem",
+  "Lucky46/Tape.lean",
+  33
+ ],
+ "Lucky46.probe_read": [
+  "lemma",
+  "Lucky46/Tape.lean",
+  39
+ ],
+ "Lucky46.scan": [
+  "def",
+  "Lucky46/Tape.lean",
+  54
+ ],
+ "Lucky46.writeLayer": [
+  "def",
+  "Lucky46/Tape.lean",
+  56
+ ],
+ "Lucky46.roll": [
+  "def",
+  "Lucky46/Tape.lean",
+  59
+ ],
+ "Lucky46.roll_length": [
+  "lemma",
+  "Lucky46/Tape.lean",
+  65
+ ],
+ "Lucky46.Stores": [
+  "def",
+  "Lucky46/Tape.lean",
+  71
+ ],
+ "Lucky46.Stores.agrees": [
+  "lemma",
+  "Lucky46/Tape.lean",
+  74
+ ],
+ "Lucky46.roll_stores": [
+  "theorem",
+  "Lucky46/Tape.lean",
+  78
+ ],
+ "Lucky46.scan_bound": [
+  "theorem",
+  "Lucky46/Tape.lean",
+  103
+ ],
+ "Lucky46.fromTape": [
+  "def",
+  "Lucky46/Tape.lean",
+  108
+ ],
+ "Lucky46.tape_row": [
+  "theorem",
+  "Lucky46/Tape.lean",
+  112
+ ],
+ "Lucky46.tapeAnswer": [
+  "def",
+  "Lucky46/Tape.lean",
+  119
+ ],
+ "Lucky46.tape_eq": [
+  "theorem",
+  "Lucky46/Tape.lean",
+  122
+ ],
+ "Lucky46.mc": [
+  "def",
+  "Lucky46/Two.lean",
+  6
+ ],
+ "Lucky46.mc_counts": [
+  "theorem",
+  "Lucky46/Two.lean",
+  15
+ ],
+ "Lucky46.values": [
+  "def",
+  "Lucky46/Two.lean",
+  34
+ ],
+ "Lucky46.sorted_values": [
+  "lemma",
+  "Lucky46/Two.lean",
+  37
+ ],
+ "Lucky46.perm_values": [
+  "lemma",
+  "Lucky46/Two.lean",
+  42
+ ],
+ "Lucky46.degree": [
+  "def",
+  "Lucky46/Two.lean",
+  47
+ ],
+ "Lucky46.score_iff": [
+  "lemma",
+  "Lucky46/Two.lean",
+  49
+ ],
+ "Lucky46.residual_root": [
+  "lemma",
+  "Lucky46/Two.lean",
+  60
+ ],
+ "Lucky46.two": [
+  "theorem",
+  "Lucky46/Two.lean",
+  68
+ ],
+ "Lucky46.tally": [
+  "def",
+  "Lucky46/Volume.lean",
+  6
+ ],
+ "Lucky46.allRows": [
+  "def",
+  "Lucky46/Volume.lean",
+  10
+ ],
+ "Lucky46.slots": [
+  "def",
+  "Lucky46/Volume.lean",
+  12
+ ],
+ "Lucky46.quota": [
+  "def",
+  "Lucky46/Volume.lean",
+  13
+ ],
+ "Lucky46.sum_ceiling": [
+  "lemma",
+  "Lucky46/Volume.lean",
+  17
+ ],
+ "Lucky46.tally_le": [
+  "lemma",
+  "Lucky46/Volume.lean",
+  25
+ ],
+ "Lucky46.tally_ones": [
+  "theorem",
+  "Lucky46/Volume.lean",
+  32
+ ],
+ "Lucky46.allRows_le": [
+  "lemma",
+  "Lucky46/Volume.lean",
+  35
+ ],
+ "Lucky46.states_exact": [
+  "theorem",
+  "Lucky46/Volume.lean",
+  45
+ ],
+ "Lucky46.terms": [
+  "def",
+  "Lucky46/Volume.lean",
+  50
+ ],
+ "Lucky46.terms_bound": [
+  "theorem",
+  "Lucky46/Volume.lean",
+  52
+ ],
+ "Lucky46.Op.ports": [
+  "def",
+  "Lucky46/Volume.lean",
+  57
+ ],
+ "Lucky46.Op.inputs": [
+  "def",
+  "Lucky46/Volume.lean",
+  62
+ ],
+ "Lucky46.requests": [
+  "def",
+  "Lucky46/Volume.lean",
+  66
+ ],
+ "Lucky46.code_cost": [
+  "lemma",
+  "Lucky46/Volume.lean",
+  69
+ ],
+ "Lucky46.request_bound": [
+  "theorem",
+  "Lucky46/Volume.lean",
+  78
+ ],
+ "Lucky46.input_queries": [
+  "theorem",
+  "Lucky46/Volume.lean",
+  85
+ ],
+ "Lucky46.table_queries": [
+  "theorem",
+  "Lucky46/Volume.lean",
+  89
+ ]
+}
