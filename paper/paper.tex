@@ -1,0 +1,165 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=1.08in,vmargin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Descent distributions of parking outcomes with a prescribed lucky set},pdfauthor={Bowen Zuo and Xiaojuan Luo}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newcommand{\des}{\operatorname{des}}
+\newcommand{\ind}[1]{[\,#1\,]}
+\newcommand{\sst}[1]{\texttt{#1}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Descent distributions of parking outcomes\\[4pt]
+with a prescribed lucky set\par}
+\vspace{12pt}
+{\large Bowen Zuo \quad and \quad Xiaojuan Luo$^{*}$}\par
+East China University of Science and Technology\\
+{\small \texttt{blackwhitez246@gmail.com} \quad $^{*}$\texttt{luoxj@ecust.edu.cn} (corresponding author)}
+\end{center}
+\begin{abstract}
+Given the lucky cars in a one-way parking process, we count distinct outcomes by number of descents for each forbidden classical pattern of length three. For the two monotone patterns we delete values in a fixed order. A single integer records the length of a pending ordered prefix, and a flag records its first-entry constraint. For the other four patterns an extremal entry separates two intervals. A uniform implementation with sequential table access takes polynomial bit time and space. We give explicit bounds for a metered algorithm and a Lean formalization starting from individual parking steps.
+\end{abstract}
+\section{The counting problem}
+Cars $1,\ldots,n$ arrive in order. Each chooses a preference in $[n]=\{1,\ldots,n\}$ and takes the first vacant spot at or to its right. A car is lucky if it takes its preference. Read the car labels in spot order after all cars park. For a fixed set $I\subseteq[n]$, keep a word $w$ if some preferences realize it with lucky set exactly $I$. Count the word once regardless of the number of witnesses. For $\pi\in S_3$ let
+\[
+ F_{I,\pi}(z)=\sum_{w\text{ kept},\ w\text{ avoids }\pi} z^{\des(w)},
+ \qquad \des(w)=\#\{i<n:w_i>w_{i+1}\}.
+\]
+Avoidance excludes every subsequence of three positions of relative order $\pi$.
+\begin{thm}\label{thm}
+For every $n\ge1$ and every $n$-bit indicator of $I$, one deterministic algorithm returns the coefficients of degrees $0$ through $n-1$ of all six polynomials in binary. For $N=n+1$ it takes $O(N^{11})$ bit time and $O(N^5)$ bits of space with sequential scans. In the accounting model of Sections~\ref{model} and 6 the respective bounds are $131000N^{11}$ and $31000N^5$.
+\end{thm}
+Ferreri and Martinez~\cite[Sections 3 and 5]{FM} enumerate avoidance classes for $I=[k]$ and ask for general sets. The recurrence in~\cite[Theorem 1.3]{TT} already counts arbitrary lucky sets and patterns. With pattern length three and labels shifted down by one it gives $F_{I,\pi}(1)$. Our goal is a worst-case polynomial bit bound for the entire coefficient array. We infer no lower bound for that recurrence.
+\newpage
+\section{Feasibility and two orders on the labels}
+Write $E_f(w)$ for the condition that every descent bottom in $w$ belongs to $I$ and, if $f=1$ and $w$ is nonempty, its first entry also belongs to $I$. Both flags accept the empty word. Write $L(f,x)=\ind{f=0\text{ or }x\in I}$.
+\begin{lem}[{Harris and Martinez~\cite[Theorem 2.3]{HM}}]\label{feasible}
+A permutation is kept exactly when it satisfies $E_1$.
+\end{lem}
+\begin{proof}
+If car $x$ is unlucky at spot $s$, then $s>1$ and the car at $s-1$ arrived earlier, so it is smaller than $x$. Conversely, assign a car in $I$ its target spot. Assign any other car the spot immediately to its left, which exists and has a smaller target label by $E_1$. Induction on the arriving label shows that the target is free and that the left neighbor is occupied whenever needed. This constructs one simultaneous choice of preferences.
+\end{proof}
+If $1\notin I$, there are no outcomes. If $n<3$, the avoidance condition is vacuous. For example, $I=\{1,3\}$ with $n=3$ permits only $123$ and $312$, the latter realized by $(2,2,1)$. Thus the rows for $123$ and $312$ are $z$ and $1$, respectively, and the other four are $1+z$. Checking only the first entry would also admit $132$.
+
+\subsection*{An order for each monotone pattern}
+Let $\delta=0$ for $321$ and $\delta=1$ for $123$. Order the labels by $\prec$, in increasing numerical order for $\delta=0$ and decreasing numerical order for $\delta=1$. In both cases the forbidden subsequence is a decreasing triple in this order. Call an edge $a,b$ backward if $b\prec a$, and let $r(w)$ count backward edges. For a nonempty word of distinct labels, $r(w)$ equals $\des(w)$ for $321$ and $|w|-1-\des(w)$ for $123$. A forward edge therefore requires its second label to be lucky precisely when $\delta=1$.
+
+\subsection*{Residual words}
+Let $V$ be the last $m$ labels in the ordered list, with the same original labels and the same mask $I$. Let $M(m,q,f,c)$ count permutations $w=Az$ of $V$ such that
+\begin{enumerate}
+\item $w$ avoids the pattern, $|A|=q$ and $A$ is increasing in $\prec$,
+\item $E_f(A)$ and $E_g(z)$ hold, where $g=f$ if $q=0$ and $g=\delta$ otherwise,
+\item $r(z)=c$.
+\end{enumerate}
+The join between $A$ and $z$ contributes neither an edge test nor a backward step. The pending prefix $A$ records positions whose labels will be resolved later. The full word, including this prefix, is still tested for avoidance. Take $M=0$ for $q>m$ or $c<0$, and $M(0,q,f,c)=\ind{q=c=0}$. At the root use $(m,q,f)=(n,0,1)$ and $c=d$ for $321$, $c=n-1-d$ for $123$.
+\newpage
+\section{A disjoint deletion recurrence}
+For $m>0$ let $x$ be the first label of $V$ in the order $\prec$. Thus $x=n-m+1$ for $321$ and $x=m$ for $123$. For $1\le t<m$ with $t\ge q$, put $b_t=\ind{t>q}$ and set $g_t=\delta$ if $t=q$ and $1-\delta$ otherwise.
+\begin{lem}\label{deletion}
+For $0\le q\le m$ and $c\ge0$ the recurrence is
+\begin{align*}
+M(m,q,f,c)={}&L(f,x) M(m-1,\max(q-1,0),\delta,c)\\
+&+\sum_{t=\max(1,q)}^{m-1}L(g_t,x)M(m-1,t,f,c-b_t).
+\end{align*}
+\end{lem}
+\begin{proof}
+Partition the words by the number $t$ of letters preceding $x$. When $t=0$, deleting $x$ preserves avoidance in both directions since $x$ is earliest in the order and cannot finish a triple from the first position. If $q>1$, the remaining pending prefix now starts after a forward step. If $q=1$, the prefix disappears and the suffix already has flag $\delta$. If $q=0$, the first edge of the suffix, when present, is forward. In each case deletion tests $L(f,x)$, passes flag $\delta$, and leaves the required backward count unchanged.
+
+Now write $w=CxZ$ with $|C|=t>0$. A backward pair anywhere in $C$ would finish a forbidden triple with $x$. Thus $C$ is ordered, and $t\ge q$ because $x$ cannot follow another entry inside an ordered prefix. Deleting $x$ produces the next word $CZ$ with pending prefix $C$. Conversely, inserting $x$ after an ordered prefix of length $t$ cannot create a forbidden triple. A new one would have to end at $x$.
+
+When $t=q$, the entry $x$ starts the old suffix, so it is tested with flag $\delta$ and the artificial join is free. When $t>q$, the new part of $C$ lies inside the old suffix. All its internal edges are forward. Its first entry inherits $f$ if $q=0$, and otherwise has exactly the flag $\delta$ required to join the old prefix. Its last entry followed by $x$ gives one backward edge with flag $1-\delta$. In both cases a nonempty $Z$ starts after a forward edge from $x$, hence has flag $\delta$. These tests are reversible, including when $Z$ is empty.
+\end{proof}
+\paragraph{Why histories can be merged.}
+At a fixed depth the remaining label set is determined by $m$. Each permitted deletion has a unique inverse on the whole indicated child class, by insertion at its recorded position. Iterating the inverses maps every residual word back into any history reaching that state. The same continuation is therefore available for either history, including all subsequent guards and increments. Each insertion places the earliest remaining label, so its comparisons with surviving labels are fixed. The only terminal word is empty with $q=c=0$. Distinct histories yield distinct words by determinism of deletion. This argument also covers an empty child class.
+
+\paragraph{The flag matters.}
+Take $321$, $n=4$ and $I=\{1,2\}$, asking for one descent. Delete $1,2$ in that order. The position histories $(0,1)$ and $(1,1)$ both leave $m=2$, $q=1$ and $c=0$, with all tests so far satisfied. The former has $f=0$, allowing $1324$ and $1423$. The latter has $f=1$, rejecting both $3124$ and $4123$. Forgetting $f$ would merge states with different sets of completions.
+\newpage
+\section{The four remaining patterns}
+For a consecutive interval $J$ of actual labels, let $H_f(J)$ be the descent polynomial for permutations of $J$ avoiding the given pattern and satisfying $E_f$. Set $H_f(\varnothing)=1$. In a nonempty word write $LtR$ at the indicated extreme $t$, with $a=|L|$ and $b=|R|$. The table specifies which of the remaining labels must go to the left, and hence fixes both subintervals $J_L,J_R$.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+Pattern & $t$ & Labels for $L$ & Required when both sides occur\\
+\midrule
+132 & maximum & largest $a$ & $L>R$\\
+231 & maximum & smallest $a$ & $L<R$\\
+213 & minimum & largest $a$ & $L>R$\\
+312 & minimum & smallest $a$ & $L<R$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each displayed inequality compares every pair from the two sides. A violating pair together with $t$ realizes the pattern. Conversely, in any occurrence containing $t$, this extreme must be the middle entry. An occurrence crossing the split without $t$ has its first entry on the left and last on the right, contradicting the listed inequality in each case. Thus only internal avoidance remains.
+
+Sum the following term over $a=0,\ldots,|J|-1$, where $b=|J|-1-a$:
+\[
+\begin{cases}
+ L(f\ind{a=0},t)\, z^{\ind{b>0}} H_f(J_L)H_1(J_R),&t\text{ maximum},\\
+ L(\max(f,\ind{a>0}),t)\,z^{\ind{a>0}} H_f(J_L)H_0(J_R),&t\text{ minimum}.
+\end{cases}
+\]
+For a maximum the left boundary is an ascent if present, and the right boundary is a descent if present. For a minimum the directions interchange. If the left side is empty, $t$ inherits the first-entry flag. A missing right side incurs no test. Both empty gives just $L(f,t)$. The boundary effects are independent of the precise endpoint labels. Concatenation is inverse to splitting, and distinct $a$ place the extreme in distinct positions. This proves the recurrence by induction and gives $H_1([n])=F_{I,\pi}$.
+
+\subsection*{A separate unrestricted check}
+Removing avoidance, cut immediately before each lucky label. Every block is increasing by Lemma~\ref{feasible}. Choose the order of the $|I|$ heads freely. Each other label $j$ chooses a smaller head and then has a unique place in its sorted block. Conversely such a word satisfies the lemma. This gives the square case of~\cite[Theorem 2.8]{FHMS},
+\[
+ |I|!\prod_{j\in[n]\setminus I}|I\cap[j]|.
+\]
+It vanishes when $1\notin I$. The six avoidance classes overlap, so adding their sizes does not compute this quantity.
+\newpage
+\section{A sequential bit algorithm}\label{model}
+\paragraph{Schedule.}
+Let $W=N^2+4$, $D=2N^3$ and $Q=N^3$. For each pattern create $D$ records with keys $(m,s,f,k)$ in increasing layer $m$, with $m,s,k\in\{0,\ldots,n\}$ and $f\in\{0,1\}$. For a monotone pattern $s=q$ and $k=c$. A positive layer tries all $0\le t<m$ from Lemma~\ref{deletion}, emitting zero for any disallowed choice. For $q>m$ even a head step leaves an excessive prefix, giving zero inductively. For other patterns use $J=\{s+1,\ldots,s+m\}$, padding $s+m>n$ with zero. For each split try $0\le i\le a$, $0\le j\le b$ and contribute the product of coefficients only if $i+j$ plus the boundary descent equals $k$ and the guard passes. Empty layers use the specified constant rules. No suffix or interval requires a new mask.
+
+Every source layer is strictly smaller. Read only the completed prefix of the table, appending the next layer with a separate write head. Each cell emits at most $Q$ summands, each with at most one input query and two table reads. Thus there are $12N^3$ cells, at most $12N^6$ summands and input queries, and at most $24N^6+6n$ table reads including output. Each output row reads the root at $m=n,s=0,f=1$ with the specified degree transformation.
+
+\paragraph{Widths.}
+Each cell counts a set of permutations of at most $n$ labels, so its value is at most $n!\le n^n<2^W$. Counts are nonnegative. We zero the first operand when a product is disabled. Thus every actual product and every partial sum fits as well. In school multiplication, reading the multiplier from its high end, doubling the current product and adding the selected row keeps both intermediate values bounded by the final product. Addition scans from the low end with one carry bit. Unary control expressions use values at most $4N\le W$, including the operands of comparisons. Indeed the inputs are at most $N$, addition adds bounds, truncated subtraction takes the left bound, and selection takes the larger branch bound. The fixed control trees in \sst{Control.lean} check the factor four throughout.
+
+\paragraph{Bit charges.}
+A slice performs a fixed local bit operation, move, copy or full-adder step with at most two temporary output bits. Allocate $k$ retained bits and at most $2t$ scratch bits for $t$ slices, charging $5t+k$ for the slices, initialization, clearing and retained output. Concatenation adds times and retained lengths. Its extra peak is the larger of the first peak and the first retained length plus the second peak. Releasing $k$ retained bits costs $k$. This is an abstract bit model. Its charges do not describe evaluation of Lean lists or runtime allocation.
+\newpage
+\section{Accounting and verification}
+Set $U=32(W+1)$ and $H=128(W+1)$. An instruction fits in $8(W+1)$ bits for seven unary fields, flags and a tag. A table record is allotted $R=4(W+1)$ bits for three coordinates, a flag, one data word and framing. The following are slice allowances before scratch initialization and clearing.
+\begin{itemize}
+\item Form $N$ marks from the input and use two nested passes to make a width template, appending four marks. Charge $P=32(1+N+N^2+W)$ and retain $K=n+N+W$ bits.
+\item An input sweep decrements a saturated index and selects the first hit. Charge $A=W+16n(W+1)$. A table sweep starts with a zero word, compares each key and selects the matching data, with return sweeps, in $S=W+DU$ slices. Three synchronous coordinate comparisons and a word copy with their rewinds fit in $U$ per record.
+\item The eight control registers hold unary indices or flags. A primitive expression node uses at most $U$ slices including copies. Addition and truncated subtraction need at most $1+2W$ unary shifts and tests, and equality uses two subtractions. Give an emission the sum of its argument sizes plus 16, a test its condition size plus 2 and both branch masses, and a loop its bound size plus 16 and the body mass. Sizes count syntax nodes. Each loop takes at most $N$ iterations, so induction bounds work by mass times $U N^{\mathrm{depth}}$. The six masses in lexicographic order are $157,203,199,199,195,157$, with depth at most three. One $H$ allowance covers a header sweep and counter maintenance.
+\item Multiplication uses $W$ initial slices and $W$ rounds of selection, shift, multiplier-bit read and addition. Including masking and accumulation gives $M=3W+W(3W+1)$. Execute the buffered summands backwards, reusing one accumulator.
+\end{itemize}
+Thus generation and clearing the accumulator take $G=H+203UN^3+W$ slices. The buffer size is bounded by $B=8Q(W+1)+W$. Put $J=H+A+2S+M$, $E=H+S+W$. Cell time and extra scratch are bounded by
+\[
+ C=(5G+B)+5QJ+(5H+R)+B,\qquad T=B+2G+2J+2H.
+\]
+The last $B$ in $C$ releases the buffer. Keeping every table and output gives
+\begin{align*}
+ \mathrm{time}&\le 5P+K+6\bigl(DC+5H+3+n(5E+W)\bigr)\le131000 N^{11},\\
+ \mathrm{peak}&\le K+6(DR+3+nW)+2P+T+2H+2E\le31000 N^5.
+\end{align*}
+For the last inequalities expand each difference at $N=2+y$. All coefficients are nonnegative, as checked in \sst{Conclusion.lean}. This completes the proof of Theorem~\ref{thm}.
+\newpage
+\section{Scope of the formalization}
+The entry point \sst{Lucky46.verified} proves \sst{Lucky46.Statement} using \sst{Lucky46.certificate}. The theorem takes a list of bits and a proof that its length is positive. Car labels, spots and preferences are shifted down by one. The degree is unchanged. Internally the binary coefficients are little-endian, and the command-line display puts the high bit first.
+\begin{description}
+\item[Parking.] \sst{Drive} starts empty and appends one vacant spot for each arriving label. All spots between preference and target must already be occupied. The bit for that car equals the truth value of hitting its preference. The final list of locations is indexed by car. The equivalence \sst{arrived\_iff} and the feasibility lemma connect it to a word read in spot order.
+\item[Multiplicity.] \sst{Original} uses the actual parking predicate, avoidance on arbitrary three-element sublists, and adjacent descents. The finite set in \sst{Counts} has words as elements. Neither preference witnesses nor proof terms enter its cardinality.
+\item[Recurrences.] \sst{residual\_partition} and \sst{Next.unique} certify disjoint deletion. The theorems \sst{mc\_counts} and \sst{iv\_counts} identify both recursive counts. The root conversion and all six cases are tied to the same input by \sst{every\_output}.
+\item[Implementation.] \sst{control\_exact} relates generated instructions to the recurrence. The theorem \sst{at\_cell} checks addresses, expression ranges, actual arithmetic and cell values. The theorems \sst{machine\_eq} and \sst{machine\_cost} apply to the same procedure. The logical cost field is a measurement, never an operand.
+\item[Encoding.] \sst{Packets.direct\_cell} connects fixed-width instruction packets to the accumulator. The theorem \sst{Probes.packedResult\_eq} identifies the six rows obtained from a flat bit tape. Each record uses $4W+2$ bits and each visit costs $32W+16$ slices. The theorem \sst{joint\_cell} links the two representations and bounds operand accesses. The constants refer to the specified slice accounting. No timing claim is made for a particular compiler or processor.
+\end{description}
+
+\paragraph{Contributions and disclosure.}
+Bowen Zuo provided the ideas, decisions and methods and coordinated the research. Xiaojuan Luo oversaw its direction. AI assisted with writing code, formal proofs, verification tests and manuscript preparation. No funding is reported.
+
+\begin{thebibliography}{9}\small
+\bibitem{FM} M. Ferreri and L. Martinez. Pattern avoidance classes of parking permutations with fixed lucky sets. \arx{2611.07267v1} (2026).
+\bibitem{HM} P. E. Harris and L. Martinez. Parking functions with a fixed set of lucky cars. \arx{2410.08057v2} (2024).
+\bibitem{FHMS} M. Ferreri, P. E. Harris, L. Martinez and E. Swartz. Enumerating vector parking functions and their outcomes based on specified lucky cars. \arx{2508.13917v2} (2025).
+\bibitem{TT} The Omega Institute, TrureTuring. \href{https://github.com/the-omega-institute/trureturing/blob/046d59f9c595976a044acf18caac4137083ab38a/Blueprint/D5/S3/Combinatorics/Parking/FerreriMartinezLuckyPatternCount.md}{Pattern avoidance with an arbitrary lucky set}. Definition 1.2 and Theorem 1.3, snapshot \sst{046d59f9}, 27 December 2026.
+\end{thebibliography}
+\end{document}
