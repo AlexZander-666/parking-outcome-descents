@@ -9,7 +9,7 @@ out.mkdir(exist_ok=False)
 cold=out/'cold'
 (cold/'Lucky46').mkdir(parents=True)
 packages=Path(os.environ.get('LUCKY46_PACKAGES',formal/'.lake/packages')).resolve()
-binpath=Path(os.getenv('LUCKY46_LEAN_BIN',Path.home()/'.elan/toolchains'/ (formal/'lean-toolchain').read_text().strip().replace('/','--').replace(':','---'))).resolve()
+binpath=Path(os.getenv('LUCKY46_LEAN_BIN',Path.home()/'.elan/toolchains'/ (formal/'lean-toolchain').read_text().strip().replace('/','--').replace(':','---')/'bin')).resolve()
 env={**os.environ,'TMPDIR':str(out),'LEAN_NUM_THREADS':'1','OMP_NUM_THREADS':'1','OPENBLAS_NUM_THREADS':'1','GIT_OPTIONAL_LOCKS':'0'}
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def run(*args,wd=cold):
